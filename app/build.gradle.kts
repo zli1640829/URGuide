@@ -65,6 +65,7 @@ dependencies {
 
     // Glide or Coil
     implementation("io.coil-kt:coil:2.5.0")
+    implementation("io.coil-kt:coil-compose:2.5.0")
     // Compose Navigation
     implementation("androidx.navigation:navigation-compose:2.7.7")
 

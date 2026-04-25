@@ -24,7 +24,7 @@ enum class Screen(val route: String) {
 }
 
 @Composable
-fun URTourApp() {
+fun URTourApp(viewModel: MainViewModel) {
     val navController = rememberNavController()
 
     Scaffold(
@@ -35,7 +35,7 @@ fun URTourApp() {
             startDestination = Screen.Home.route,
             modifier = Modifier.padding(innerPadding)
         ) {
-            composable(Screen.Home.route) { HomeScreen(navController) }
+            composable(Screen.Home.route) { HomeScreen(navController, viewModel) }
 
             composable(Screen.ApiA_List.route) { ListScreen(navController) }
 

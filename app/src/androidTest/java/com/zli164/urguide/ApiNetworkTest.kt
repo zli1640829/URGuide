@@ -16,7 +16,7 @@ class ApiNetworkTest {
         // API Key
         val apiKey = com.zli164.urguide.BuildConfig.MAPS_API_KEY
         val response = RetrofitClient.apiService.searchPlaces(
-            query = "University of Rochester dining hall",
+            query = "University of Rochester landmark",
             apiKey = apiKey
         )
 
