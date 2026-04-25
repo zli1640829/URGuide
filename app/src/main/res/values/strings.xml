@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">URGuide</string>
+    <string name="app_name">UR Tour</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_places">Places</string>
+    <string name="nav_settings">Settings</string>
+    <string name="welcome_message">Explore Rochester</string>
 </resources>

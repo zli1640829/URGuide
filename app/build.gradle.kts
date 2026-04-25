@@ -65,4 +65,11 @@ dependencies {
 
     // Glide or Coil
     implementation("io.coil-kt:coil:2.5.0")
+    // Compose Navigation
+    implementation("androidx.navigation:navigation-compose:2.7.7")
+
+    // Google Maps for Compose
+    implementation("com.google.maps.android:maps-compose:4.3.3")
+    // Maps Compose Utility
+    implementation("com.google.maps.android:maps-compose-utils:4.3.3")
 }
