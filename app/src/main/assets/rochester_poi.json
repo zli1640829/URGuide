@@ -1,0 +1,171 @@
+{
+  "html_attributions" : [],
+  "results" :
+  [
+    {
+      "business_status" : "OPERATIONAL",
+      "formatted_address" : "500 Wilson Blvd, Rochester, NY 14627, USA",
+      "geometry" :
+      {
+        "location" :
+        {
+          "lat" : 43.1289908,
+          "lng" : -77.6290382
+        },
+        "viewport" :
+        {
+          "northeast" :
+          {
+            "lat" : 43.1305371802915,
+            "lng" : -77.62756581970849
+          },
+          "southwest" :
+          {
+            "lat" : 43.1278392197085,
+            "lng" : -77.6302637802915
+          }
+        }
+      },
+      "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon_background_color" : "#7B9EB0",
+      "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+      "name" : "Douglass Dining Hall",
+      "opening_hours" :
+      {
+        "open_now" : false
+      },
+      "photos" :
+      [
+        {
+          "height" : 1080,
+          "html_attributions" :
+          [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/109810507431315101669\"\u003eAlicia Wei\u003c/a\u003e"
+          ],
+          "photo_reference" : "AU_ZVEFkCpBb6YbYz6jBsAd3GWHo_Tm5hYIgf430G5qOprrAVdcMUVqvVAuVTn5DQlH1St4p3vrzow0z7DdhNmhZKhFCXgMH494dxypi4aWb2lgzwpklo0b5y3MArSEZhXqayJns0DOydnZGqvfOPW_M-y4IScBfCBsGJUw5v1dlQ-466KerFZC_nrqvCGC2E413Jpu-N-OlFEP42fh6hz6yZrkxqkFG0ZyCUobOn15X_eAVq_ZBFK7hcD18D0kcO3DYiD4li88JLC5LhojvA20QT0SZ1idh2BIqvuWlNqZEqSGJrMYBa0HuC8R8YlipZB8FuvTTQarPKxahVETh5VhRbx4daYhm8PB7w2KkB_lk27iyZ1fqWhQPA7-9bp5J6AJs3jR-1k9lsEwIKtknWkw63AAg8IubghZYYA8Encob8epqKALj",
+          "width" : 1920
+        }
+      ],
+      "place_id" : "ChIJrz4yw8e01okR3eyNRv3Dn4c",
+      "plus_code" :
+      {
+        "compound_code" : "49HC+H9 Rochester, NY, USA",
+        "global_code" : "87M449HC+H9"
+      },
+      "price_level" : 1,
+      "rating" : 4,
+      "reference" : "ChIJrz4yw8e01okR3eyNRv3Dn4c",
+      "types" :
+      [
+        "establishment",
+        "point_of_interest",
+        "university"
+      ],
+      "user_ratings_total" : 172
+    },
+    {
+      "business_status" : "OPERATIONAL",
+      "formatted_address" : "Library Rd, Rochester, NY 14611, USA",
+      "geometry" :
+      {
+        "location" :
+        {
+          "lat" : 43.130171,
+          "lng" : -77.626481
+        },
+        "viewport" :
+        {
+          "northeast" :
+          {
+            "lat" : 43.1312671302915,
+            "lng" : -77.6253206197085
+          },
+          "southwest" :
+          {
+            "lat" : 43.12856916970851,
+            "lng" : -77.62801858029151
+          }
+        }
+      },
+      "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon_background_color" : "#7B9EB0",
+      "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+      "name" : "Danforth Dining Hall",
+      "opening_hours" :
+      {
+        "open_now" : false
+      },
+      "photos" :
+      [
+        {
+          "height" : 2000,
+          "html_attributions" :
+          [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/106824774681489688398\"\u003efrankie huang\u003c/a\u003e"
+          ],
+          "photo_reference" : "AU_ZVEGp1lRL3xknciJGr_72dabX463Ia4TAMdtBeKlqZ5ui6pkTYdXGsf70Pl6bDc0GHgY5s8YUr5jaisE-c132RzKu3xr7gUdRr5QylFgy4ijeFb3yb6aNZRC2691xdGD7IlBuvmvRg-xH4-XRXxNR-6mwXTu4s0fJVfX7YsftlR0mUjXooCEJRIGz1LOoEMTsOKj_VpXRn3aNin7G3-pXzLyRFBhrElgiT7aSc3wifIfUjR_8bGIiknDi4H8Bb5mX29SEiAKTTbI-dQCbh1ypWJaXBckznGJQEuLj8Z3_GWQe5ec6TWXnRIOYK8xLLhvOgeA2t5WDodDjsK_AGxF2p5zmaGNNX4luYCap-gcJdbaHua06kAI8capvh66edTWUl2OtgzLVZpAlm7r3N_oiwhCit0EsieGCBbP_frAD48s5XP7N",
+          "width" : 4000
+        }
+      ],
+      "place_id" : "ChIJ7T_eXca01okR5SyR_qWQ09Y",
+      "plus_code" :
+      {
+        "compound_code" : "49JF+3C Rochester, NY, USA",
+        "global_code" : "87M449JF+3C"
+      },
+      "price_level" : 1,
+      "rating" : 4.1,
+      "reference" : "ChIJ7T_eXca01okR5SyR_qWQ09Y",
+      "types" :
+      [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total" : 72
+    },
+    {
+      "business_status" : "OPERATIONAL",
+      "formatted_address" : "Rochester, NY 14642, USA",
+      "geometry" :
+      {
+        "location" :
+        {
+          "lat" : 43.1230693,
+          "lng" : -77.62497230000001
+        },
+        "viewport" :
+        {
+          "northeast" :
+          {
+            "lat" : 43.1244049802915,
+            "lng" : -77.6233254697085
+          },
+          "southwest" :
+          {
+            "lat" : 43.1217070197085,
+            "lng" : -77.62602343029151
+          }
+        }
+      },
+      "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color" : "#7B9EB0",
+      "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name" : "Dining Services",
+      "place_id" : "ChIJVVVVBcy01okR6SsjURsFENE",
+      "plus_code" :
+      {
+        "compound_code" : "49FG+62 Rochester, NY, USA",
+        "global_code" : "87M449FG+62"
+      },
+      "rating" : 1,
+      "reference" : "ChIJVVVVBcy01okR6SsjURsFENE",
+      "types" :
+      [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total" : 1
+    }
+  ],
+  "status" : "OK"
+}
