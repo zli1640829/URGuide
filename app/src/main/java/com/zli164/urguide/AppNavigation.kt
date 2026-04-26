@@ -15,7 +15,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.zli164.urguide.ui.screens.DetailScreen
 import com.zli164.urguide.ui.screens.HomeScreen
-
+import com.zli164.urguide.ui.screens.ListScreen
 
 enum class Screen(val route: String) {
     Home("home"),
@@ -41,6 +41,9 @@ fun URTourApp(viewModel: MainViewModel) {
             composable("home") {
                 HomeScreen(navController, viewModel = viewModel)
             }
+            composable("list") {
+                ListScreen(navController, viewModel = viewModel)
+            }
             composable(
                 route = "detail/{placeName}",
                 arguments = listOf(navArgument("placeName") { type = NavType.StringType })
@@ -49,11 +52,6 @@ fun URTourApp(viewModel: MainViewModel) {
                 DetailScreen(navController, viewModel = viewModel, placeName = name)
             }
 
-//            composable(Screen.ApiB_Detail.route) { backStackEntry ->
-//                val placeId = backStackEntry.arguments?.getString("placeId")
-//                DetailScreen(navController, placeId)
-//            }
-//
 //            composable(Screen.Settings.route) { SettingsScreen(navController) }
 //
 //            composable(Screen.Info.route) { InfoScreen() }

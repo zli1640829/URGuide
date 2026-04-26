@@ -27,4 +27,6 @@
     <string name="Genesee_Hall">The fancy dorm</string>
     <string name="Douglass_Dining_Hall">Culinary tragedy</string>
     <string name="Danforth_Dining_Hall">Actually edible</string>
+    <string name="no_results">No result found</string>
+    <string name="title_list">Ur places list </string>
 </resources>
