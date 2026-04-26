@@ -1,6 +1,5 @@
 {
   "html_attributions": [],
-  "next_page_token": "AU_ZVEF18Qr6BXSW4hDFyx7LcU-Imb500z0cqjzKu4KR14RW405mDVazRB0IAglgJAPP4uGVmGmX7hFirrsB9EdXIk2YDIiVc583GgdlPZVwM0dSpcyBG70s4L-ZY0Gf4H2kC021asjy_R4gxqonC-wgvgyh-HpyqAb258s3YBmqoGrIKCLcSf6yqOS-j9xaRVh3qr6oHT0b7gGrNDf3sXVibnKp4_ZKU9lBmn2tZtjXUaGtEfhBoTVkvpIzuKKt-caRwqnlYJ34SV0Sf1iyFAe24gmgqfvldZ8eEkaX2LKWA07XYhGj6l0GdRSc0ws8VtLfiiET3BX-wYkGZyJCyJmIupp5JjRNpE3wOkAIpy_m7MMjjmcfDZwl-cNCaOpXXxVciaMgP4_hInPaR1X_tHGx40-GUgXMgbIgklC3s6DetBfg4qpepINjGY_g1z_LLiW8eE0Tp73Xf2lc0rw4ixJ8bBkFDamKtSYukaM3P7S20uBMdK0N6EYqsEV-SlI2-6sTnFt4wbJtbmKwyaDMMO3Bt_todTt6P-RmIRfFjvr10cxPAXoXo-vYv_vo7i9XQF-_cTBwqD6gOXMJOdINjjEoCm-KRmDy_B_iikyXLSg3bGbHhRdQVn_RKqjk0v-ZqB6SYNT4RP0w_T_VUxt85bpKXlKG77cg48bltXEsKJ0rVmlSxA4i6t3v3-DqBhUznvIn03Pa9OqQPj0L9mfVXvr4CY2H7DDYNPfkTgtVzgxS8OEFBIwUQ58yGRNKPXs1B0hZ8SBFX15xL85K3Rv5-HoQU_BpqEHUTOCF-_wE1EeDYyZTdMdpt16bjGxQOSSFa3sE4y84MgI95IU",
   "results": [
     {
       "business_status": "OPERATIONAL",
@@ -8,16 +7,16 @@
       "geometry": {
         "location": {
           "lat": 43.1305531,
-          "lng": -77.6260033
+          "lng": -77.62600329999999
         },
         "viewport": {
           "northeast": {
-            "lat": 43.1318686,
+            "lat": 43.13186859999999,
             "lng": -77.6215141
           },
           "southwest": {
             "lat": 43.1163786,
-            "lng": -77.6343096
+            "lng": -77.63430959999999
           }
         }
       },
@@ -25,13 +24,14 @@
       "icon_background_color": "#7B9EB0",
       "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
       "name": "University of Rochester",
+      "category": "Class Room",
       "photos": [
         {
           "height": 3200,
           "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/100869185666401021645\"\u003EMicah Bettenhausen\u003C/a\u003E"
+            "\u003ca href=\"https://maps.google.com/maps/contrib/100869185666401021645\"\u003eMicah Bettenhausen\u003c/a\u003e"
           ],
-          "photo_reference": "AU_ZVEGU-RUZeVJgEER7AK02qErlwiYlAJ3M197DVObdmTyN1or9EhyjwSknu7sFceNm1YeUAAQ7r4qVMmzUWsBW32AM7UD-D0p2ks93MqN8V_PW_fdBMWLAoEqIUOPUqztcVosHoyfGNRKijBy_j2bR--sUKkqbKZoGHl5Fx-Nt2FamhqhTmuOYzYL85ow8zpfy5yg06-CaTyiPUQGAOUyYKHVTFjADy0NLfuZQclvG7LkSSa2Ff3xLy94TUUsPj2hmk5k_lwrENMAU-XfiE73vK3yEHYYPdEXFGdxzIGbf4tl4Md43A4BAN-SQ6rBbQu0_w7czigAE-sgRaFcv0mLmf1NYLcpAqNWp4ixZnKt797bK8jtBgfq2lH_R36Pyxqcq9dQtJo1hEJXhxCVYd_eKptA_uZV0QQ1_fyXYHdoStaK5fA",
+          "photo_reference": "AU_ZVEGyU6Z6duOqyrhvI1Zwy9M7NMGk2Hi-qi9Nh5Sqn75LE6tA5TM2hbmyXv_lNBNdfyNsbikROpDc2Gd0iZRVYZxgQ2wAjUWvC05bjoBzWqvAiiw-2m1DZTJo5pUCJLIP4Ln7Hf5DFY_U41c8u860uprbuYMCWhooPkNp4Bd7LlaFjgMs0gttiPirY2Q6vZWsOypmmfXXisNQrGImkxNIFVg35pScATK41sExXW6h9xgjqKdjctHYwDBo-dS8Aqkt65zMNdbqjSDBey9K7wyW0QfqL4bL1-tfWcs6hTVpTfp0m4KJjXu-gu3PSGbZpkubWhjZfbxtZcgYrrW3wVhL91n7mX79Mni4aLW6tVnEceesr6Qfdt_eXqCNqJsqSlAzJXGDgSoyknYkr7Z9sf6_UnXCOHB1CUgoHzzBrNnETy-YIg",
           "width": 4800
         }
       ],
@@ -51,214 +51,16 @@
     },
     {
       "business_status": "OPERATIONAL",
-      "formatted_address": "5 Castle Park, Rochester, NY 14620, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1322994,
-          "lng": -77.611865
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1337299302915,
-            "lng": -77.6105393697085
-          },
-          "southwest": {
-            "lat": 43.1310319697085,
-            "lng": -77.6132373302915
-          }
-        }
-      },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
-      "icon_background_color": "#7B9EB0",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "Landmark Society Of Western New York",
-      "opening_hours": {
-        "open_now": false
-      },
-      "photos": [
-        {
-          "height": 2592,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/113158867734487740269\"\u003ERyan Jarles\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEEWTsP4LzYb9FR1G1YkE5cWJw52ALNooiGfraAEzzvLrfNAVEEcOeIf1TD7MS-A85DMWoqK7vPeJsbGAHkpLSFOmWiGrhxnszJIMhPL91cexc_9DLxqfuqQoylcZzIfvXillBLhwwwTKVhyN0j58qhA0fsx5mFNVklEC3p33otOZSv-9VBtT8Uqf0cxL-k3AXGy0R6R0P_a7diCz7DzUXQ3njA-1kF5-TYlnMKA8xZ4l4qbsCul-JyHu7bcXbwlmB1w7CiuoRucQ2eVk7yogKgHTHIFtSJ27wZ1ZZmZ7pQ6eEZjf_eRta0jfh6ABUN6dFx3owPLnZ1PVkVF_nngCbO8emDIxTTk3WEfWxiMKT4nEzHeOSXdtmPtoheCOShrtelF6D_c6TA3oPL1LFVulknOcN14CqDnpgOY2CzKnko",
-          "width": 3872
-        }
-      ],
-      "place_id": "ChIJddeHHfy01okRAbNl_cIbqSc",
-      "plus_code": {
-        "compound_code": "49JQ+W7 Rochester, NY, USA",
-        "global_code": "87M449JQ+W7"
-      },
-      "rating": 5,
-      "reference": "ChIJddeHHfy01okRAbNl_cIbqSc",
-      "types": [
-        "establishment",
-        "point_of_interest",
-        "tourist_attraction"
-      ],
-      "user_ratings_total": 7
-    },
-    {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "201, University of Rochester, Rochester, NY 14627, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1288812,
-          "lng": -77.6297743
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1304773802915,
-            "lng": -77.6278724697085
-          },
-          "southwest": {
-            "lat": 43.1277794197085,
-            "lng": -77.6305704302915
-          }
-        }
-      },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
-      "icon_background_color": "#7B9EB0",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
-      "name": "Wilson Commons",
-      "opening_hours": {
-        "open_now": true
-      },
-      "photos": [
-        {
-          "height": 2432,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/102976339719770313538\"\u003EAryaman Majumdar\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEGSV3_7eSfV7iBYja3CQRdBhbmZkfXCvbsVmJDCLgACJzX4Wj7990IKNUdol0oGLlzxkTRPLXeWSlSH60MjlWU7DzbhGEvwxtBp1AonQ6BUiRBZs09FR18x2ROO7R8UOVQu-IJAPgsGWDT6bxCfsvcC4xkAKk6010pSIdbGqJcOdhXQtFOx6dS6DJwUa5H1QfdAfelBOXFuQ7FyA2_UBPQfsWV7nvqz3x_tCq53qiNcPv4HbI1KTj8qyn1W-9s020pO2ZDNXnuARG_4Ek6SXmElTv-1K6yCVj78nKprnC5dvQs1NUWUciH0ufzz4hFqWLvBNIDzKK6eRZ0gCM1lYS3wJg7uW52rHgS7GDfedtAXI-8HXkbErPLyoiWMzNaOddnpZgpf79Kfqga3bKpp_5hf-9NSws5sxPcDsWg",
-          "width": 3286
-        }
-      ],
-      "place_id": "ChIJ4XlR5Me01okRH5KZf96z5Mc",
-      "plus_code": {
-        "compound_code": "49HC+H3 Rochester, NY, USA",
-        "global_code": "87M449HC+H3"
-      },
-      "rating": 5,
-      "reference": "ChIJ4XlR5Me01okRH5KZf96z5Mc",
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ],
-      "user_ratings_total": 4
-    },
-    {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "2370 East Ave, Rochester, NY 14610, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1396827,
-          "lng": -77.5422058
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1409665302915,
-            "lng": -77.5407994197085
-          },
-          "southwest": {
-            "lat": 43.1382685697085,
-            "lng": -77.5434973802915
-          }
-        }
-      },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
-      "icon_background_color": "#7B9EB0",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "Stone-Tolan House",
-      "photos": [
-        {
-          "height": 3024,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/103406757795716592668\"\u003EDebi Bower\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEF8UBBIT4hj1d6MPoNrrgnFoCw1Ci6agCf0T7wsqSY2b0I_LSkNuRzL5AcdsTPcU6hgw9mEhbyyYtTMNQfhVrqWdqMGzE404YKUUuUBwlbBCvT5KZl2YikizqYLpai0tMZTLGb90S6yTbjBBXZbb1VweDzJYlEHL8GO0MbXbKfP8UN1RP41caUMZlBARMNAQQZ8tXbcnDIu1kBE409IWv4PpbS_lXb61WhEGYAxq-7BVeDvgPVXqFsiLamlBj8yNFNwfHj31DqFt0j4XaT-egiTXzn9V72Fgfv1ZtEVLAtxxG6M720aBXXPb09Pv56hKrCUhDaVImbqygrMSdQEqL74xK8pS6uLy9tt717KAbueoUHPR2m5K2oayT1sPDKHlwIOJJGCsFCQtZDNVr4RoxFS2NiGQ9bchQyRUv_RzQmA5ZBS",
-          "width": 4032
-        }
-      ],
-      "place_id": "ChIJ2fgHrI3K1okRJVvwcG8WCHc",
-      "plus_code": {
-        "compound_code": "4FQ5+V4 Rochester, NY, USA",
-        "global_code": "87M44FQ5+V4"
-      },
-      "rating": 4.6,
-      "reference": "ChIJ2fgHrI3K1okRJVvwcG8WCHc",
-      "types": [
-        "establishment",
-        "museum",
-        "point_of_interest"
-      ],
-      "user_ratings_total": 20
-    },
-    {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "900 East Ave, Rochester, NY 14607, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1528123,
-          "lng": -77.5802521
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1541771302915,
-            "lng": -77.5789593197085
-          },
-          "southwest": {
-            "lat": 43.1514791697085,
-            "lng": -77.5816572802915
-          }
-        }
-      },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/museum-71.png",
-      "icon_background_color": "#13B5C7",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/museum_pinlet",
-      "name": "George Eastman Museum",
-      "opening_hours": {
-        "open_now": false
-      },
-      "photos": [
-        {
-          "height": 680,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/102752062908123757000\"\u003EKeith Watson\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEGTHY1TH3G86eGreFDcV5-iC4Rmvatnv23iAUAMPafGj4zRJEkh5gQMmhX_HLixFzNnvcFUdalVj-hhRP_8Uh09xerDnqm-4Yzo65kAkGY5SAWG5DKDTrHogESRX2YJFQJVOM9XoaYKrVbxx1sY6SIRX8VaDGh4MsoFmCttfoiPW716RTtmQvrgMLZ-23TWMqm3HMlLR4Tr1AT9hHaKmGjd0IdSpMOS3np4PfN8gMQsn4eEA1CaHWfPcClNpuMFMRJ2q5yJoFXyNQS3lLFA5D41QTUtOE9u0OpgOZzNZo5VA40_BwflVLvPoCREDy3ltyMjat5DiPaU1j4b6HwqZx-r2cAz6zYclnWKttXdrXsYgWy0MXqhJaZ6N4We4KY6pAfpwkg3dwoMKLybqh6S-wH_yNx6sqMoz_X-UsNpo7TEWg",
-          "width": 1024
-        }
-      ],
-      "place_id": "ChIJzZVna5611okRr5EKId-9lJg",
-      "plus_code": {
-        "compound_code": "5C39+4V Rochester, NY, USA",
-        "global_code": "87M45C39+4V"
-      },
-      "rating": 4.7,
-      "reference": "ChIJzZVna5611okRr5EKId-9lJg",
-      "types": [
-        "establishment",
-        "movie_theater",
-        "museum",
-        "point_of_interest",
-        "tourist_attraction"
-      ],
-      "user_ratings_total": 2633
-    },
-    {
-      "business_status": "OPERATIONAL",
       "formatted_address": "500 Wilson Blvd, Rochester, NY 14627, USA",
       "geometry": {
         "location": {
-          "lat": 43.1285191,
+          "lat": 43.12851910000001,
           "lng": -77.6309687
         },
         "viewport": {
           "northeast": {
             "lat": 43.1298942802915,
-            "lng": -77.6298175697085
+            "lng": -77.62981756970849
           },
           "southwest": {
             "lat": 43.1271963197085,
@@ -270,6 +72,7 @@
       "icon_background_color": "#7B9EB0",
       "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
       "name": "University of Rochester - Warner School of Education and Human Development",
+      "category": "Class Room",
       "opening_hours": {
         "open_now": false
       },
@@ -277,9 +80,9 @@
         {
           "height": 3600,
           "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/110725621553740819532\"\u003EImran Khan\u003C/a\u003E"
+            "\u003ca href=\"https://maps.google.com/maps/contrib/110725621553740819532\"\u003eImran Khan\u003c/a\u003e"
           ],
-          "photo_reference": "AU_ZVEFElt5RE6nfjCoLClEdK2rmZsm_KekG5vs4KI54jD2uVfus0tWPwCxd176xnv3HLNeWGRuOr_tosYiz1ZzmDoKW60yJ0RVCJc0EwRePWa7X-c2wa45Hj8vRajhtlZL7hWkNSlnGuzPvPFjoMmQIdGFeMM1Gz6_4OYf8Xmgmwaljsgl5qhtabyg4WYKK9YTk6ugGi_5kn8JJJbJaGKdpWwHUuXZ8XXn2R_Q62Pr1jA5kPX3qaZwqWFtbN3WQuPNI32CGM7rQINhfjWUIbgZYpEC06GdOGZszJvJbPTIuQP3WeXw_yal9xvsYUv_7Ofb9zpvc8XzMYrkXJ0BrZZk79kLRCxJ-wcVsvvq5rM2WwJ5b9F_xVIMP4_lSXsMW7C1pLd5UpBaKwbCHY-jHIGLUKdeDXBvco_zzSTX-EiC6iA_XXvT0",
+          "photo_reference": "AU_ZVEF5xFNDH2v8sEkFoNUEYIQwi_x6eRQfTv424v3RsVwSVRt3pLb3TbzpbAWK0XywTJcytCbL556azL53jQJpZ4ag5IXjPaDk7GauAOW5r1mEWmRKCaqu4LkgRk4emPHSh9y5dSh-eU1dU2FULdDMkuzdKonOrQMOaAW9D3hsherahjVA_vuPF7uBvvf8eH1pr_UTnAF0PsG6lCk_-wApV7dqaJGqObmLqUAQrtudQMD-5Sy0uCn56e8_A_lvcZAb_nkNEZI4tbpr2UITW8hiBfC7JnHuV_G8NKnWcr6W30vpwzr_kSI_7jdzBBlOtZB11YbkouV7vxIr6Y26w_JHxMyKfxJZiKuKuLTewb0-PWsxFkIl90YfGXvRxsscC3VNFcvlTYcUzwy49jAf4Wexkosr-3aP2Jfd72cquG9BZZ-uedUj",
           "width": 4800
         }
       ],
@@ -299,240 +102,319 @@
     },
     {
       "business_status": "OPERATIONAL",
-      "formatted_address": "755 Library Rd, Rochester, NY 14627, USA",
+      "formatted_address": "321 State St, Rochester, NY 14608, USA",
       "geometry": {
         "location": {
-          "lat": 43.1283383,
-          "lng": -77.6288678
+          "lat": 43.160073,
+          "lng": -77.619287
         },
         "viewport": {
           "northeast": {
-            "lat": 43.1298241302915,
-            "lng": -77.6271230697085
+            "lat": 43.16133983029149,
+            "lng": -77.6178680197085
           },
           "southwest": {
-            "lat": 43.1271261697085,
-            "lng": -77.6298210302915
-          }
-        }
-      },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/civic_building-71.png",
-      "icon_background_color": "#7B9EB0",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/civic-bldg_pinlet",
-      "name": "Rush Rhees Library",
-      "opening_hours": {
-        "open_now": true
-      },
-      "photos": [
-        {
-          "height": 3024,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/110379386331374651849\"\u003ETyler (Jaffar)\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEG7t35Kis0fJX2wLqCFXaAloPvowU-zvPG4Yvc2tdQa_tlzfywpTGmNCTaFDF6aeCSG1YfCeIqjRVaF8_KiYfGJgzvGuuq4JT_EBXoO1xE4yt2JihmHYUIMdLSR_KStsAaZ7MaHLuDqnfpY7TntvSaANI5s6cr6rhuGTB4GJmLnDXsUl9PR2W0ki5PT768nXqy4PMRGAAAKpCJ4-TO8xQkXSHgjGWNBwRa7eKF-4y61yWCrl4L5fUpWv9eggV9jvZxTJkFBLTZSqFMErdguhOW02naK-0bFn4WSgtSCZgQ7wI53wlTE8jUwk4MuPC-QFWydnJhjuxNwP1xjfbsChY7wPbagdNDG5UgO0q7fzY5ZBYTQeH1z-hOnaoyGQEqE_ygsmSWUiZUtUF-DTl14GEUsSUZln4sg1KM7lkocjBmY8t0",
-          "width": 4032
-        }
-      ],
-      "place_id": "ChIJq6qq18e01okRLTUngWveFa8",
-      "plus_code": {
-        "compound_code": "49HC+8F Rochester, NY, USA",
-        "global_code": "87M449HC+8F"
-      },
-      "rating": 4.8,
-      "reference": "ChIJq6qq18e01okRLTUngWveFa8",
-      "types": [
-        "establishment",
-        "library",
-        "point_of_interest",
-        "university"
-      ],
-      "user_ratings_total": 39
-    },
-    {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Mt. Hope Cemetery, Mt Hope Ave, Rochester, NY 14620, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1346381,
-          "lng": -77.6156516
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1361391802915,
-            "lng": -77.6142851697085
-          },
-          "southwest": {
-            "lat": 43.1334412197085,
-            "lng": -77.6169831302915
-          }
-        }
-      },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
-      "icon_background_color": "#13B5C7",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "Susan B. Anthony Gravesite",
-      "opening_hours": {
-        "open_now": true
-      },
-      "photos": [
-        {
-          "height": 4032,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/100964477095683444691\"\u003EAnna M Silva\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEEB-6j0gDS8VTqDZ2K-cjcoKrJRnVqfenkRYyLGasInx1AUuNrSpAGVViQomjY3Xpyp2bTK6WisrQg_s0ABakRyGKbU5QCGOw7mUtHsavyzTQ_QvwKzANShk7gMRl7GyWmNgNIAMbteASQx3ic8wzXB2dhXYwpHwSb4ydP6pZxg1Uxruj5zz9YfPO0nmVSisUco3_RFBKm1Wrrj8s7cKoL6U1xXdsRJnzh1N6KkzSkMvikjkSBWtFZDQ-NILZw3X5DBs7VMS5edlQZYRoSjWCKrX3cDeLr2rIx6kPMzm3PIC-cG7LEcuIKEVK_M6MYiQctohQ7MhHUwO_bm5HNkjBB1T1D4qrpPJQ7tixv2971Lv_Bey_Wl5jOnWJZ_brxajhvmPOGVdNJ37RBCuz8os5LaZ-716qHVHttwQeTHpkc",
-          "width": 3024
-        }
-      ],
-      "place_id": "ChIJcfoYsd201okRm1NY7jQJJLI",
-      "plus_code": {
-        "compound_code": "49MM+VP Rochester, NY, USA",
-        "global_code": "87M449MM+VP"
-      },
-      "rating": 4.8,
-      "reference": "ChIJcfoYsd201okRm1NY7jQJJLI",
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ],
-      "user_ratings_total": 226
-    },
-    {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "500 Wilson Blvd, Rochester, NY 14611, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1295933,
-          "lng": -77.6292697
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1308687302915,
-            "lng": -77.6276163197085
-          },
-          "southwest": {
-            "lat": 43.1281707697085,
-            "lng": -77.6303142802915
+            "lat": 43.1586418697085,
+            "lng": -77.6205659802915
           }
         }
       },
       "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
       "icon_background_color": "#7B9EB0",
       "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
-      "name": "River Campus",
-      "place_id": "ChIJ____v8e01okRniAkk1SPge4",
-      "plus_code": {
-        "compound_code": "49HC+R7 Rochester, NY, USA",
-        "global_code": "87M449HC+R7"
+      "name": "Monroe Community College Downtown Campus",
+      "opening_hours": {
+        "open_now": false
       },
-      "rating": 5,
-      "reference": "ChIJ____v8e01okRniAkk1SPge4",
+      "photos": [
+        {
+          "height": 1628,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/108634587504655093817\"\u003eMonroe Community College Downtown Campus\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEGXo--_ihk4HJrJqrJR08TRQseoPpMtboltrpWQRiwDiJeE0xn1oIVZ5qrv0sojq8nMp7n_hMZ7LiQOgmfIbjRtrJ1Vqjlx0x3rmseih8zpRJeB4X3iW0inDRexyG9Pc6nVaqpSZE-dzVxKS6RGwOiejs3D7mfjqGtM91UXSoIISPfJa-rj67mS_yaQzyMTz-Dd6NVR8CdWeS6c21e5iX1IkQFCVO1FNTV8m74l257R_tskW452bIYX1GTP19IaLr6n43TJFVo-nz2PyKsyP20h2GifJc40kvgX4vPSpUXOAw",
+          "width": 2048
+        }
+      ],
+      "place_id": "ChIJuy7HUle01okR8T6WB6kwWmI",
+      "plus_code": {
+        "compound_code": "596J+27 Rochester, NY, USA",
+        "global_code": "87M4596J+27"
+      },
+      "rating": 4.6,
+      "reference": "ChIJuy7HUle01okR8T6WB6kwWmI",
       "types": [
         "establishment",
         "point_of_interest",
         "university"
       ],
-      "user_ratings_total": 1
+      "user_ratings_total": 66
     },
     {
       "business_status": "OPERATIONAL",
-      "formatted_address": "5 Castle Park, Rochester, NY 14620, USA",
+      "formatted_address": "120 Trustee Rd, Rochester, NY 14620, USA",
       "geometry": {
         "location": {
-          "lat": 43.1323337,
-          "lng": -77.6118002
+          "lat": 43.1250209,
+          "lng": -77.6299873
         },
         "viewport": {
           "northeast": {
-            "lat": 43.1337420302915,
-            "lng": -77.6105401697085
+            "lat": 43.1262703802915,
+            "lng": -77.62830766970851
           },
           "southwest": {
-            "lat": 43.1310440697085,
-            "lng": -77.6132381302915
+            "lat": 43.1235724197085,
+            "lng": -77.63100563029151
           }
         }
       },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
-      "icon_background_color": "#13B5C7",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "Warner Castle",
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Computer Studies Building",
+      "category": "Class Room",
+      "photos": [
+        {
+          "height": 3120,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/114927524128170684094\"\u003eRobbie Cecil\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEGCFRj9C82oHAKPoOerufQVUx6g2tMDIWu0RN2AGeyYAcci326Oue5aa__mPIggaRvW1gF2HUybUPJQni6QUSnCHHmUNwZVguMNCBUAdN0DiZG2r733jHg4W74Yszrc2P7_WFEpDCyq1GVpqpM4EAxsIWAB-_ys58Nc0x8qPZZRmzk-3u4213CCAE6CH-9YZg_QOViw9A3ZK85vmeL6Y3ZddXtOvexUtopt-sjo38Njb6XQFb8vIaDruFyujz-Fnj-bDNGS32Dr9lnh-R9NePxtO_9Ikrk0TJS6hTAvjDzA2UiFOyDlEtXZHJ3FPn4MhOoCSrAnnm0i_ZL5WtJcy59nGXhAFNbwDzB8CTiDAyktsOdvbLhuuFXiG8G9QXvsB1K7yzL8fiRf7Gh8lOLYr0Y4jnw7RNDsBFhzPmWWa70y0iY_",
+          "width": 4160
+        }
+      ],
+      "place_id": "ChIJb8xA3Mm01okRk3T5gnQO7Ws",
+      "plus_code": {
+        "compound_code": "49GC+22 Rochester, NY, USA",
+        "global_code": "87M449GC+22"
+      },
+      "rating": 3.8,
+      "reference": "ChIJb8xA3Mm01okRk3T5gnQO7Ws",
+      "types": [
+        "establishment",
+        "point_of_interest",
+        "university"
+      ],
+      "user_ratings_total": 4
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "601 Elmwood Ave, Rochester, NY 14642, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1230503,
+          "lng": -77.6269403
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1244576302915,
+            "lng": -77.62587161970849
+          },
+          "southwest": {
+            "lat": 43.1217596697085,
+            "lng": -77.6285695802915
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "University of Rochester School of Medicine and Dentistry",
+      "opening_hours": {
+        "open_now": true
+      },
+      "photos": [
+        {
+          "height": 854,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/114355627739598786689\"\u003eUniversity of Rochester School of Medicine and Dentistry\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEE7v1RLRhBQ7qr3PzRnDt4iCQoPV9zyLQgarVOjvOGV53-p1pZv6gXW6_xX1lG4pC04Hez6KjpXsyXFfWv18s86VMa6Gx-BfuxRkBifFkoRVK1c5RI4_qkWdp-W0cEwYhW4WTvCdlhl-rrcNlQNRzRSi_tb_UxFbA2mp1BxTcMAjSn5mjJ6mckIWA_AH1iyom3ZsmEXPGy41LtCE0oGx30GPefWhQ_3q3wWnrte2_EAVjcd4GSIGpsgFN2GwEaeBDd2PF9IpVr4X5UQ7rUDUvwBjcGOh6Wjh7F6QaiNYfPIGQ",
+          "width": 1280
+        }
+      ],
+      "place_id": "ChIJQ62UH8y01okRyr35j0XysEg",
+      "plus_code": {
+        "compound_code": "49FF+66 Rochester, NY, USA",
+        "global_code": "87M449FF+66"
+      },
+      "rating": 3.5,
+      "reference": "ChIJQ62UH8y01okRyr35j0XysEg",
+      "types": [
+        "establishment",
+        "health",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 62
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "161 Chestnut St 5th Floor, Rochester, NY 14604, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1532945,
+          "lng": -77.603392
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1548468302915,
+            "lng": -77.60187266970848
+          },
+          "southwest": {
+            "lat": 43.1521488697085,
+            "lng": -77.60457063029151
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Rochester Educational Opportunity Center (REOC)",
+      "category": "Class Room",
       "opening_hours": {
         "open_now": false
       },
       "photos": [
         {
-          "height": 3140,
+          "height": 511,
           "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/104151683832411685730\"\u003EDan Dangler\u003C/a\u003E"
+            "\u003ca href=\"https://maps.google.com/maps/contrib/115573929027650989887\"\u003eRochester Educational Opportunity Center (REOC)\u003c/a\u003e"
           ],
-          "photo_reference": "AU_ZVEELdrhcdgskAO7g73NMx7zB88VIEf7PS5elhC8gNm_KnI0OGum60FR2Qtq8aTSDUWykmXPIwHM2RMAvNwKNOy1iLqEBvQJoKW9iFzFQijfkyRwJ0YcZbiBrr_IY7-IHR-um-_cPhxk5_2Rqp_sM6YdYiN62OI1ZfHqCCQQfuUa1xFstyAMfa-d7irs2IFEyOdQrG-PiYYipFZMac8ZJFreadR4egbKHITDTlF6AAlbh63ktECeYVZq5yQBpuZ7GjwYDzMEvn54-cf1b3BLHv4bkOkg791H0s-t7ZCO66c9Pkh2-cKoF84YUnn79Raeen9dypqI7aiZGqw2hzzFkoTaVp7swxN3BaqJ6NCXeATeAtfx1L6EhxW-glPe1K1plhGk1mlSk6wzgYZ0J9i-KZtf9sgqozbeSzpgQz4lJTgFS_Q",
-          "width": 4710
+          "photo_reference": "AU_ZVEEdTdgPX81Ckxz141t1NK5vvirwiko0cYcQCxbURiFtCA5L8KYJwgWqgwqKWXAXK3eyfUd5vbCFWcJtnrLjGykObsHLtt7zpdVunuekbxNlN3mgv2SJxPVdjunBJ6fGL_BG91dNazzHOabDp69ujkG9UvBo7OPUM2WyjSo0hxnG9nzk_MUKOfNTjc4n3E2aRIO7s19k93GPOHYTO18vcnm45ZyjVd-k1r3Nv8tKJlroJvSoZ3o7KpjeYXvqYK118kirfSv5134fBR7UO0r8cH9lzG8-uZ7-MELPLsDexulChA",
+          "width": 851
         }
       ],
-      "place_id": "ChIJ1yufwd601okRqCmoOi3q0Cs",
+      "place_id": "ChIJibTwoqy11okR20ulnU-BsOU",
       "plus_code": {
-        "compound_code": "49JQ+W7 Rochester, NY, USA",
-        "global_code": "87M449JQ+W7"
+        "compound_code": "593W+8J Rochester, NY, USA",
+        "global_code": "87M4593W+8J"
       },
-      "rating": 4.4,
-      "reference": "ChIJ1yufwd601okRqCmoOi3q0Cs",
+      "rating": 4,
+      "reference": "ChIJibTwoqy11okR20ulnU-BsOU",
       "types": [
         "establishment",
-        "point_of_interest",
-        "tourist_attraction"
+        "health",
+        "point_of_interest"
       ],
-      "user_ratings_total": 118
+      "user_ratings_total": 91
     },
     {
       "business_status": "OPERATIONAL",
-      "formatted_address": "45 Exchange Blvd, Rochester, NY 14614, USA",
+      "formatted_address": "44 Celebration Dr Suite 3100, Rochester, NY 14620, USA",
       "geometry": {
         "location": {
-          "lat": 43.1546626,
-          "lng": -77.6126655
+          "lat": 43.1235442,
+          "lng": -77.6196923
         },
         "viewport": {
           "northeast": {
-            "lat": 43.1560526302915,
-            "lng": -77.6110283197085
+            "lat": 43.1249875802915,
+            "lng": -77.61835086970849
           },
           "southwest": {
-            "lat": 43.1533546697085,
-            "lng": -77.6137262802915
+            "lat": 43.1222896197085,
+            "lng": -77.6210488302915
           }
         }
       },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
-      "icon_background_color": "#13B5C7",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "Times Square Building",
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "University of Rochester Information Technology (Suite 3.100)",
+      "category": "Class Room",
       "opening_hours": {
         "open_now": false
       },
-      "photos": [
-        {
-          "height": 4032,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/112189830478431081405\"\u003EThe information Duck\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEE5_kFErlnObSdXcMREmohdbb5jaFCJECdg1aV4QTMMuHReQAzdvzSKaw9tLHDR2p3qFlYd8JqNA0Gl1Y72Nr40AM-GDarcZ1smqBgb00SxvyjH9TBOAzmm_k-ZNWVusgMcCPQOTAIQ8VLixN2yIIOmiKXE8AOqnjr7jhD2N6OFIAU8jDZ0uGHBLYVX9urjGPig0iCnddjCQTsI43l3riAA1EQPQ1zy5qLbfa3FHabSY_JeL3fqRtVrU0bFmDjcnLS1A5GjDt9qG9rstKA_yPhsKlMKwbV0pOtxTIxayHn6BP9J8K2rjh0w51duTAluFW_tXvgFeyV4CqrSnLYWV1azWvoFyse9aTPPT8gzwjdyByT44kBf0ScPq_frYuAiF38GdcHmw3CpyaGCgQBD71KQKwxGC06_RDBSZj7za7k",
-          "width": 3024
-        }
-      ],
-      "place_id": "ChIJ62nkXf-01okR5Ffx5aD3-qw",
+      "place_id": "ChIJEbZ-r0q11okRFj0uKG3PCww",
       "plus_code": {
-        "compound_code": "593P+VW Rochester, NY, USA",
-        "global_code": "87M4593P+VW"
+        "compound_code": "49FJ+C4 Rochester, NY, USA",
+        "global_code": "87M449FJ+C4"
       },
-      "rating": 4.5,
-      "reference": "ChIJ62nkXf-01okR5Ffx5aD3-qw",
+      "reference": "ChIJEbZ-r0q11okRFj0uKG3PCww",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "500 Wilson Blvd, Rochester, NY 14627, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1250396,
+          "lng": -77.62979319999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1262802802915,
+            "lng": -77.62830456970849
+          },
+          "southwest": {
+            "lat": 43.1235823197085,
+            "lng": -77.6310025302915
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Department of Electrical and Computer Engineering - University of Rochester",
+      "category": "Class Room",
+      "opening_hours": {
+        "open_now": false
+      },
+      "place_id": "ChIJRxiVAsi01okRgrmVq4-w4FE",
+      "plus_code": {
+        "compound_code": "49GC+23 Rochester, NY, USA",
+        "global_code": "87M449GC+23"
+      },
+      "rating": 5,
+      "reference": "ChIJRxiVAsi01okRgrmVq4-w4FE",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 2
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "107 N Clinton Ave, Rochester, NY 14604, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1593445,
+          "lng": -77.6076073
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.16068508029151,
+            "lng": -77.60615886970849
+          },
+          "southwest": {
+            "lat": 43.15798711970851,
+            "lng": -77.60885683029151
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Rochester Early Childhood Education Center",
+      "category": "Class Room",
+      "opening_hours": {
+        "open_now": false
+      },
+      "place_id": "ChIJAQAAQP-01okR8KRw1W18iJk",
+      "plus_code": {
+        "compound_code": "595R+PX Rochester, NY, USA",
+        "global_code": "87M4595R+PX"
+      },
+      "reference": "ChIJAQAAQP-01okR8KRw1W18iJk",
       "types": [
         "establishment",
         "point_of_interest",
-        "real_estate_agency"
-      ],
-      "user_ratings_total": 63
+        "school"
+      ]
     },
     {
       "business_status": "OPERATIONAL",
@@ -544,12 +426,12 @@
         },
         "viewport": {
           "northeast": {
-            "lat": 43.1289175802915,
+            "lat": 43.12891758029149,
             "lng": -77.6265893197085
           },
           "southwest": {
             "lat": 43.1262196197085,
-            "lng": -77.6292872802915
+            "lng": -77.62928728029151
           }
         }
       },
@@ -557,6 +439,7 @@
       "icon_background_color": "#7B9EB0",
       "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
       "name": "Meliora Hall",
+      "category": "Class Room",
       "opening_hours": {
         "open_now": true
       },
@@ -564,9 +447,9 @@
         {
           "height": 2432,
           "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/102976339719770313538\"\u003EAryaman Majumdar\u003C/a\u003E"
+            "\u003ca href=\"https://maps.google.com/maps/contrib/102976339719770313538\"\u003eAryaman Majumdar\u003c/a\u003e"
           ],
-          "photo_reference": "AU_ZVEGPMADPhoDgsoPEcmIdmiPGdDY2ErpcjFXwjXAX4Minros2VSX2VUoy68fYkjzf1YinLDqb10I3xsN1FNval7Ln1OXzJDyJES5FPh_I4ajOwVI3qND2lJJmDwlLnx0jm-PrXi_Op1E5t_sbLQy5WDnEYCEcYAP9Ofx9IB3Lba-QyrXYCTzTqbEimJXvBhu3ELe8vljctkWgzMoU-ry2bUxhwt9X6tU-7ukyYK_1Hwra6TrHd5gR8DAjx0Xn-wpAZ3XlBNMonlEpacVHcNGKduS713aI2LRp5LZP0hiP9IgHH3GzWJzK_ndWtfLx7uSHVLTLSI4SxTknUPeKkeAzAF268kaJ-1TUMGpc5QxmeKnoR7iFn3mOzpwtI0G8GDu6M_fGyKzNfZGEDM4Psbfujuh4MuPLW_4OQP56nYkIRZhJhA",
+          "photo_reference": "AU_ZVEGrfQ3z-5s0iqHklL7uOY1mhUY2PCwNmSFehovrx_13JL14fxT2nQx4luerqfIl-eSl-nmQJ_w2kRzhE7vH9i7K1AgvuLuQUZr8ksRiU6CH1KI4-Wf_5EDAdPHf4BL28cxOiFzqKPkpFG_rwqsmZVYxmO5MDJ9HsgFOAoVzRCkqa7Yj7VTIker2MYPwaj3PB0cC7LvxkSQjggqVS5GBsPaFl-tYR6BvB-3ptsjNx5zNzTYkbvKJfvEO6o2LCLlxtkjZx1gVRHe7EkZYFD3OZIPb5RqcX9s76coB07poM8RAieKVcW4X4B7Kqh9iZBBu6QsN9SminVgQjtELwOeVZFK-6nzuPaJhvbw00xxxvmJ6RdpCexduDuQc3AMvjM0T78ejeaXTNq-ooClNFhR5ztBJxHqFx23FgOfGn6uSfv3EAQ",
           "width": 3286
         }
       ],
@@ -587,53 +470,194 @@
     },
     {
       "business_status": "OPERATIONAL",
-      "formatted_address": "5 Castle Park, Rochester, NY 14620, USA",
+      "formatted_address": "1150 University Ave STE 20, Rochester, NY 14607, USA",
       "geometry": {
         "location": {
-          "lat": 43.1324586,
-          "lng": -77.6110575
+          "lat": 43.15291999999999,
+          "lng": -77.572632
         },
         "viewport": {
           "northeast": {
-            "lat": 43.1338329302915,
-            "lng": -77.6100725197085
+            "lat": 43.1542411302915,
+            "lng": -77.57136701970849
           },
           "southwest": {
-            "lat": 43.1311349697085,
-            "lng": -77.6127704802915
+            "lat": 43.1515431697085,
+            "lng": -77.57406498029151
           }
         }
       },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
       "icon_background_color": "#7B9EB0",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "Sunken Garden",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Logical Operations Training Center",
+      "category": "Class Room",
+      "opening_hours": {
+        "open_now": false
+      },
+      "photos": [
+        {
+          "height": 1728,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/109055518222489022123\"\u003eLogical Operations Training Center\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEHGgNQN3h5tNHgyrpC5EjktqcS4vEGDKsyfVJi-L9IGPK6XqCUA3uU1AvEQibuwWgsJ17BmM4L7oFnWU56BVTTwWns-2_9HnHUmSQ5FqfjI6Bdvipml4qZyjg4LpPXwuEMDm68zg8yU_N2hOqcYucxod6gJi3ZsJ7g4pEiAnSN9G64ZQkTcaYo0I1oVZrJkMiZT01i4c5WofRtyUUatNkP49mSmY_pBAn3UrTTuONqY3QNXSTeh5XaxkvHTxoKaiS3Gk0qAMijIzgWYpMKPFT8VlH9HkCPrmEKZBqbtvBnz1w",
+          "width": 2592
+        }
+      ],
+      "place_id": "ChIJMwB8Nr1K0YkRAuENiJbNu8k",
+      "plus_code": {
+        "compound_code": "5C3G+5W Rochester, NY, USA",
+        "global_code": "87M45C3G+5W"
+      },
+      "rating": 4.9,
+      "reference": "ChIJMwB8Nr1K0YkRAuENiJbNu8k",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 35
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Rochester, NY 14611, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1271821,
+          "lng": -77.62828440000001
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1286035802915,
+            "lng": -77.62677756970851
+          },
+          "southwest": {
+            "lat": 43.1259056197085,
+            "lng": -77.62947553029151
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Department of Economics - University of Rochester",
+      "category": "Class Room",
+      "place_id": "ChIJJaxE_be01okRy1hYv-uS13g",
+      "plus_code": {
+        "compound_code": "49GC+VM Rochester, NY, USA",
+        "global_code": "87M449GC+VM"
+      },
+      "rating": 5,
+      "reference": "ChIJJaxE_be01okRy1hYv-uS13g",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 4
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "150 Sawgrass Dr, Rochester, NY 14620, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1138074,
+          "lng": -77.6037029
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.11540108029151,
+            "lng": -77.6024859197085
+          },
+          "southwest": {
+            "lat": 43.11270311970851,
+            "lng": -77.60518388029152
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Golisano Institute for Business & Entrepreneurship",
+      "category": "Class Room",
+      "opening_hours": {
+        "open_now": false
+      },
+      "photos": [
+        {
+          "height": 3024,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/108479041801550672352\"\u003eGolisano Institute for Business &amp; Entrepreneurship\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEH-LceX18T4bCGtxaDCbp6t6V6jkdKD48Y6IrUZGcFrh95TfUKjxNkRtnp10HzI5r4qiENuNucYHqtx_sfkC631tPP0gi7ikJSRB3N4TEWIAMOoUUs39_u6o6dgoCzdJLEX0loGJL_PQBYH-s71P4L-kPh7SeBPnenOV7j-JRN6TeZT0rU6EqGDcDT53Cq5RQZ6_d_mjhTg8Gjlyswcrblm8unQ-umsXbTuzElrXw_Kek2msbPxK3GrYkb6TjF8T4CUkLdVmHWS4edrrl9p92NbP_oLjbj6P91mKW7EBtf-kA",
+          "width": 4032
+        }
+      ],
+      "place_id": "ChIJZZ-60opL0YkRuXDVidRZzRY",
+      "plus_code": {
+        "compound_code": "497W+GG Rochester, NY, USA",
+        "global_code": "87M4497W+GG"
+      },
+      "rating": 5,
+      "reference": "ChIJZZ-60opL0YkRuXDVidRZzRY",
+      "types": [
+        "accounting",
+        "establishment",
+        "finance",
+        "point_of_interest",
+        "school",
+        "university"
+      ],
+      "user_ratings_total": 7
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "201, University of Rochester, Rochester, NY 14627, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1288812,
+          "lng": -77.62977429999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1304773802915,
+            "lng": -77.62787246970849
+          },
+          "southwest": {
+            "lat": 43.12777941970851,
+            "lng": -77.6305704302915
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Wilson Commons",
+      "category": "Class Room",
       "opening_hours": {
         "open_now": true
       },
       "photos": [
         {
-          "height": 4032,
+          "height": 2432,
           "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/107178074814360555869\"\u003ESarah Bogdan\u003C/a\u003E"
+            "\u003ca href=\"https://maps.google.com/maps/contrib/102976339719770313538\"\u003eAryaman Majumdar\u003c/a\u003e"
           ],
-          "photo_reference": "AU_ZVEGHmNbiGKDzvPJiKF_0li16xoDdFV8kCh5b0UvnJP7D_tkzwG2kw7pMVZn9AwQSZZq7eh_0gJUcAx1RUS8n0Sb8ynSY-MYQUnqbPZgMKwczgKpqNJ5ZU8000rMUbrirhWhQ07O1zQL-kI15T_dzV6Hc8VJWtJK55QhYWWdoXYTpcLHflE28nD09cvNhguE9ep9K2iCM58kjbLRkZlpes6OfnPmdwDIgvIsL8BVGMKOi1lbxUH7kL5yib5UwjqR-SdDd_AhhwN-kVoPSoti1NuqCGT2disyyGf1stsmfbDsSUHJ-qOCr1EvkrU-ZRZXuKHgEZNsad2mqvqj9UtKisufb4iRTASs7L_oYGijomu49sq92CxoG0YXzmLF3FhqShSiT_p95rE-xOZAqea6O8vbZH7zZmLk9X6ITyXvc-Hgdm8VMfa-3VPXurmnjzNHf",
-          "width": 3024
+          "photo_reference": "AU_ZVEE65J0Rqe3pP4cEUfIryvV_WzhHRcAHQ9tIgsVeCzY1R82YEIOdowqILbGos3WrsH7s396P0Nxf4d_ofVafIKY3mkSDsvb1IzrJfkySrt4_l2hwI585PGbIsWklLdZza_MeHnyeuCjiq96DvDDA5dKGoqmMKabkcKrLpaC6ntx-vSPlORK6aTmiun32QxqfW9usreeYo4YS2zJG7m5KshvF7aHui4anO0_HV9hEYXn_AiB9lj5hkH9kBWuYwLE_RYcc5ikiLsv5aeLWZdYb7G583Rge67-t9zibzQYDS0DOqgfPntL1x_NuA4pHLKXVmXd9mEnM-0mUFb05XoW2V0fbZ3bAEFBxbjyGLLZVjemHkyU4y3_jclsTO_-8zUuA8JlCrPokcboVgDKCQeif5iA0JMQ6JsDBmijJCZc",
+          "width": 3286
         }
       ],
-      "place_id": "ChIJE_2-yEcyWkARplRh9N95Vho",
+      "place_id": "ChIJ4XlR5Me01okRH5KZf96z5Mc",
       "plus_code": {
-        "compound_code": "49JQ+XH Rochester, NY, USA",
-        "global_code": "87M449JQ+XH"
+        "compound_code": "49HC+H3 Rochester, NY, USA",
+        "global_code": "87M449HC+H3"
       },
-      "rating": 4.7,
-      "reference": "ChIJE_2-yEcyWkARplRh9N95Vho",
+      "rating": 5,
+      "reference": "ChIJ4XlR5Me01okRH5KZf96z5Mc",
       "types": [
         "establishment",
-        "point_of_interest",
-        "tourist_attraction"
+        "point_of_interest"
       ],
-      "user_ratings_total": 492
+      "user_ratings_total": 4
     },
     {
       "business_status": "OPERATIONAL",
@@ -646,11 +670,11 @@
         "viewport": {
           "northeast": {
             "lat": 43.1383572302915,
-            "lng": -77.6125164197085
+            "lng": -77.61251641970848
           },
           "southwest": {
             "lat": 43.1356592697085,
-            "lng": -77.6152143802915
+            "lng": -77.61521438029149
           }
         }
       },
@@ -658,6 +682,7 @@
       "icon_background_color": "#7B9EB0",
       "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
       "name": "University of Rochester Press",
+      "category": "Class Room",
       "place_id": "ChIJY3layuC01okRh5ddh5S66wA",
       "plus_code": {
         "compound_code": "49PP+QC Rochester, NY, USA",
@@ -674,303 +699,536 @@
     },
     {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Elm Ave, Rochester, NY 14620, USA",
+      "formatted_address": "120 Trustee Rd, Rochester, NY 14620, USA",
       "geometry": {
         "location": {
-          "lat": 43.1257611,
-          "lng": -77.6197408
+          "lat": 43.1247303,
+          "lng": -77.6309888
         },
         "viewport": {
           "northeast": {
-            "lat": 43.1271436802915,
-            "lng": -77.6183730197085
+            "lat": 43.12593378029149,
+            "lng": -77.6296329197085
           },
           "southwest": {
-            "lat": 43.1244457197085,
-            "lng": -77.6210709802915
-          }
-        }
-      },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
-      "icon_background_color": "#13B5C7",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "Alexander Millener grave",
-      "photos": [
-        {
-          "height": 1336,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/116490045388886996441\"\u003EOren Kessler\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEFI6urPwc1BWxY_MRgq6HHftOMrqI0teq3tIa-W8lARu8G6oaYcE07hvMVGh306yoZucU9mebmeBGJgjs8F-QO413bW5kf9UH4Ktah6dD_IPRbVh8npNFNvpXGLUqU-qNk2LexXRAPBEX4b9klhqjvSP9FmU4FvRB5PKx0xZhAj3RdxwcM33vGvtLnYRUZuEzI8vWjT9YURqR1S8rBWf9inuEhXiSjaDT3YM4GH1VqX_PRh1DLEH_yIiTIX7lixT4TnujAcxusJEyZeS6RMn7JBnq7qO7smf81TS14sChRplHUBcKE-3o5Z57t4w5hCMRNIoEvHuIR9Hz-Bk_fK0UQU_NaYGogqRD0mldDPcdH7V0pIS3Sxftjo1tXUJhFPTiShe_FFUJaRfITSbf7tvYuuBaxC59HUzfZ1Vn7H84C59_hT",
-          "width": 1000
-        }
-      ],
-      "place_id": "ChIJS2a-YAC11okR2Si9k8b3wno",
-      "plus_code": {
-        "compound_code": "49GJ+84 Rochester, NY, USA",
-        "global_code": "87M449GJ+84"
-      },
-      "rating": 5,
-      "reference": "ChIJS2a-YAC11okR2Si9k8b3wno",
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ],
-      "user_ratings_total": 2
-    },
-    {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1045 Wilson Blvd, Rochester, NY 14627, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.127008,
-          "lng": -77.632325
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1284396802915,
-            "lng": -77.6308167697085
-          },
-          "southwest": {
-            "lat": 43.1257417197085,
-            "lng": -77.6335147302915
-          }
-        }
-      },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/worship_general-71.png",
-      "icon_background_color": "#7B9EB0",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/worship_christian_pinlet",
-      "name": "University of Rochester Interfaith Chapel",
-      "opening_hours": {
-        "open_now": true
-      },
-      "photos": [
-        {
-          "height": 1580,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/109783311710389270624\"\u003ERonald Parrish\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEFP13AyJBA88mooTn6YIxGLdAca04nyfOqO4lV6K--j7Lr4gr6zkerk-bnfK0-oPrZt0dn3Ku8tN34WKURSbW70Nus6fPN1sb84btemt3WFyyRmG4aNn5pwrYZbDr275T1dIkCa1aBkvmdTAdr8TX7UHHMWfud3aY75dTQP6T4q7Ta9BnfXWtE8Eoj-6Wfjg4VY9IPiKhC5H0BQgfKnJR4d3a88qGBsoZCIXLNqhwFiafEdcZGUfR2MbIxyAEZfbLzFxLfpujG_vmkJilnIPunhEJXTd5A-_BLSoFGQvBmvBi2LI6ihxC3VeYxdIdIqhCu0iDipn6M2hDxEb4I0eZTovTd_021gwBlUR7jVsPRz2vb4-xvaFAMf0N23hxdV71hLO7PjV4R3XAgA97lEiQuXqH35IxzAj3ZaHYoeJQf2vNp9",
-          "width": 1595
-        }
-      ],
-      "place_id": "ChIJq1yfosa01okRAGWaBw0NdbE",
-      "plus_code": {
-        "compound_code": "49G9+R3 Rochester, NY, USA",
-        "global_code": "87M449G9+R3"
-      },
-      "rating": 4.8,
-      "reference": "ChIJq1yfosa01okRAGWaBw0NdbE",
-      "types": [
-        "church",
-        "establishment",
-        "place_of_worship",
-        "point_of_interest"
-      ],
-      "user_ratings_total": 40
-    },
-    {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "480 Intercampus Dr, Rochester, NY 14620, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1256019,
-          "lng": -77.6291352
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1267873302915,
-            "lng": -77.6277790697085
-          },
-          "southwest": {
-            "lat": 43.1240893697085,
-            "lng": -77.6304770302915
+            "lat": 43.1232358197085,
+            "lng": -77.63233088029151
           }
         }
       },
       "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
       "icon_background_color": "#7B9EB0",
       "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
-      "name": "Robert Goergen Hall",
+      "name": "Department of Earth & Environmental Sciences - University of Rochester",
+      "category": "Class Room",
+      "place_id": "ChIJI6ZE_be01okRe1PdghVHT54",
+      "plus_code": {
+        "compound_code": "49F9+VJ Rochester, NY, USA",
+        "global_code": "87M449F9+VJ"
+      },
+      "reference": "ChIJI6ZE_be01okRe1PdghVHT54",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "500 Wilson Blvd, Rochester, NY 14623, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1306592,
+          "lng": -77.62692389999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.13257008029149,
+            "lng": -77.62537641970849
+          },
+          "southwest": {
+            "lat": 43.12987211970849,
+            "lng": -77.62807438029151
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Department of Information Technology - University of Rochester",
+      "category": "Class Room",
+      "place_id": "ChIJx_FT9sa01okROQM_5ekJ_dE",
+      "plus_code": {
+        "compound_code": "49JF+76 Rochester, NY, USA",
+        "global_code": "87M449JF+76"
+      },
+      "rating": 5,
+      "reference": "ChIJx_FT9sa01okROQM_5ekJ_dE",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 1
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "300 Wilson Blvd, Rochester, NY 14620, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1269071,
+          "lng": -77.6308178
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1283890302915,
+            "lng": -77.62924236970849
+          },
+          "southwest": {
+            "lat": 43.1256910697085,
+            "lng": -77.6319403302915
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Simon Business School",
+      "category": "Class Room",
       "opening_hours": {
         "open_now": false
       },
       "photos": [
         {
-          "height": 2432,
+          "height": 1363,
           "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/102976339719770313538\"\u003EAryaman Majumdar\u003C/a\u003E"
+            "\u003ca href=\"https://maps.google.com/maps/contrib/108177281666903266369\"\u003eSimon Business School\u003c/a\u003e"
           ],
-          "photo_reference": "AU_ZVEEn3rT085SMx2wdrYgn_YhbXMlkRTK1eHJLGn1FmEcehb-CeJ9IJbDPNfgi5qz2TdxpQ92UuzMzKrQU-Mor3ASxn35YdLENy1E7t-EoprMP729ewMkmYeoFuDD6bHS3kN5B6lXjWq4AprsEmaLcHKI5CFUC3OmA0dNOBgGLOr8aFPJf9UsByXRtFZErv3uOz1mC3JXPG2YMJtrqzUTh168WLh3_zCv1wAgjU_Sj1p-3mjsoVR9dS6-0-pts8Pe8DWMejxew0fCDV5Q3IiXlCBc9lXtu6uvxNLS5ZlkB3_vEddIf06b3YXetMHVYPmtXAMhrgdp6D2iYRNWR19hkvfD8kwBy8vsSXG-FBJZ1PPDyB8liA_6sEAx2jAwgCn-_NL4XxdLUyBqLXrXgHcShmc8S4kBGqXoEP8qj7TARbzk",
-          "width": 3286
+          "photo_reference": "AU_ZVEGVVNRbLeuDzoe2me2ct827xDHgIvT26MktbSpNMHPO_Pc4hmEv2piWpEKaM47I13dj6aqRs3ARqN6JjiX86UiKjAlwLPBkrKzzi8JPeUl8bHI7_gGKJ5LOABF1kU2-h3qxCN5HuMYByK0VHW8nJ5iNeyxxKZnUH3VN7kK9qt7Yu4zFQsElQcDKxHJwjTyufjuLu7-2m08nDy3539J8Zk7KEKzzH5nOwf4xoqIdat3LrXwuRNVGvuAteOWlJylSsc1FMbrI8zEusQEatAH_yDp0OqASYMkw4TzoSABk6o2qqg",
+          "width": 2048
         }
       ],
-      "place_id": "ChIJrW_qycm01okReBzVluo6IDk",
+      "place_id": "ChIJw2_RCba01okRyfSIE8ZqnfY",
       "plus_code": {
-        "compound_code": "49GC+68 Rochester, NY, USA",
-        "global_code": "87M449GC+68"
+        "compound_code": "49G9+QM Rochester, NY, USA",
+        "global_code": "87M449G9+QM"
       },
-      "rating": 4,
-      "reference": "ChIJrW_qycm01okReBzVluo6IDk",
+      "rating": 5,
+      "reference": "ChIJw2_RCba01okRyfSIE8ZqnfY",
       "types": [
         "establishment",
         "point_of_interest",
-        "school",
         "university"
+      ],
+      "user_ratings_total": 40
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1580 Elmwood Ave, Rochester, NY 14620, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.12616149999999,
+          "lng": -77.5957327
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1276202802915,
+            "lng": -77.59419561970849
+          },
+          "southwest": {
+            "lat": 43.1249223197085,
+            "lng": -77.59689358029151
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name": "Amiko Learning Center",
+      "category": "Class Room",
+      "photos": [
+        {
+          "height": 960,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/110462637936186646190\"\u003eAmiko Learning Center\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEG4cSDUpCFJ-Y72G4z7jqZWsJJTfWT-9pDL3XPHwTBv8Moig751-887lqk-X0ySnMumDzTXhobpldou2FTnpLXNUisgXPP7OVWde5idbxO29gFItpv0wihcAqLjim8rIZqWDJ_aX6bypUkKeqRJ29r_7H4y2Pn7rHOhzdn4YsG1rEfwWQro6fc9nkeJN_-1-SgJGAQ1jnKw3_jp3TUjXp0i3LfHCx7_IiVisTxho96nWrwnBMlWQSDZqYHm-w4PaxbpXaVsLjQb1wFmTqK-2tSFS2RocMhZoLWQCooqhMGGjg",
+          "width": 1280
+        }
+      ],
+      "place_id": "ChIJA0tqYJLK1okRpOvexyPWOJQ",
+      "plus_code": {
+        "compound_code": "4CG3+FP Rochester, NY, USA",
+        "global_code": "87M44CG3+FP"
+      },
+      "rating": 4.4,
+      "reference": "ChIJA0tqYJLK1okRpOvexyPWOJQ",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 13
+    }
+  ,
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Susan B. Anthony Halls, 740 Library Rd, Rochester, NY 14627, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1298408,
+          "lng": -77.62677479999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.13110588029149,
+            "lng": -77.62547841970849
+          },
+          "southwest": {
+            "lat": 43.1284079197085,
+            "lng": -77.62817638029151
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+      "name": "University of Rochester First-Year Housing",
+      "category": "Residence Hall",
+      "photos": [
+        {
+          "height": 1440,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/113470184149095451051\"\u003eSabastian Abelezele\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEEDUZ4cX7h8Mwzn4qy8nkogaOq6fGM_JLFwkSiaUPp3JKYGStNj6v4hHD8ybpCL3RChJc9d51Xv3W81bdDESr2-JtvuhdO2amuZhoXgM0aZtfM724CUntktyjcH0cTfMrn_6UVcZQZAVL1931ocxfRsIcCUebyK1WASwJFFYOhF7bMZjM622qmYKDIQxnah-foHSKYuI2hyRwUNAUkB6TbEInSErQ24HOiL_5K-J1MnmjW45xRdYusY5v0ymS-7ofuYEDh9s7DryUWYlOvApNysHgP3e5NUnR9EkRuocNVDD3Lg9l3AAzRUPo2S2QfLpeHVgNc2uA1m1_2UHgp0oAV7rZvY2mOCHgZTEbiEeX_gZwcyk_lkrVzgwMd7KEHz98UJNKFTlnKzyS3aYT48u4_D4itjuGHtvA3vRyc3jy5b0wQ",
+          "width": 2560
+        }
+      ],
+      "place_id": "ChIJuQybPL5L0YkRt_si2sAWalc",
+      "plus_code": {
+        "compound_code": "49HF+W7 Rochester, NY, USA",
+        "global_code": "87M449HF+W7"
+      },
+      "rating": 3.9,
+      "reference": "ChIJuQybPL5L0YkRt_si2sAWalc",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 17
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "740 Library Rd, Rochester, NY 14627, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1297817,
+          "lng": -77.62676619999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1310724802915,
+            "lng": -77.62546321970848
+          },
+          "southwest": {
+            "lat": 43.1283745197085,
+            "lng": -77.6281611802915
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+      "name": "Susan B. Anthony Hall",
+      "category": "Residence Hall",
+      "photos": [
+        {
+          "height": 3000,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/110936572329016791836\"\u003eElmer Mendoza\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEHb7hxnudHFSr179jyx4gzo13hOCSh_oI11mhYZKWQAwEJHNZhYx0nQBdFsoJoclwE8fGkCJ3ux5y3ptP604CQElBSzPf961x9RKKjL9-6kowSzbOxGhGBRAWVtUJ1SyD8uIr55ic0gjOLcY0sEECYhWMUVfaRR0rP494cFNjwqELerncN-1_0TitCQZlUCZYXv2rwC5W9c6epv8tb4O6-pynTESifUj7d5RGKKSt0AVTTxR7Ww27o1po8lcwWaPoeAr3iakLEowqxW3xESaqUEcEQc4u6vJZoW9o54t5WGIfDPNgEubLqDS8ZWS5ct0OmIjvrm0tc_xYM7IOZRqIp7CqIMUQl6HZbmfkt5hNdxLgIN_jvkD2jsbys6I6N1Q_uhkcN4y6zQq5WdFNnPuesqXCiDFPZQmwmAe8e2dZ4_J7Sc2177r1C80dy1j0sE",
+          "width": 4000
+        }
+      ],
+      "place_id": "ChIJ-e02Q8a01okRC9i5E8mD5To",
+      "plus_code": {
+        "compound_code": "49HF+W7 Rochester, NY, USA",
+        "global_code": "87M449HF+W7"
+      },
+      "rating": 4,
+      "reference": "ChIJ-e02Q8a01okRC9i5E8mD5To",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 8
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "University of Rochester, 730 Library Rd, Rochester, NY 14627, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.1299649,
+          "lng": -77.6277508
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.1311777302915,
+            "lng": -77.6267624697085
+          },
+          "southwest": {
+            "lat": 43.1284797697085,
+            "lng": -77.62946043029152
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+      "name": "Genesee Hall",
+      "category": "Residence Hall",
+      "opening_hours": {
+        "open_now": true
+      },
+      "photos": [
+        {
+          "height": 2268,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/102814367140265839320\"\u003eCredible Critic\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEF2Koqykh17aHYG6pNSFA0XQa8mecPBTsSyv8Fcq68E6GW7wSzaEUqgczsKuMoxQszn17pywFvQ-KKsYUdbNusnzH2PRYaqPR6bSpHXQmijep4TSmq156pPP8OnhDPs4FSLmohrgVGBMMzda3BZ4o6ziTx_NjZBV4EJJVRI4-nZa6RG7Y10fG3ySDKu7NPFvkL-Tfn05OCWHVoZIeUBS4BZT8dZHfT1Dpnl2HrbdJUY72azadNHioRdDkQPVsU5cJA5aXzpLBmoRB-Fkn-UvIA4piP4jBHTzL3u8GhPj_cf561iqdygMyxfPEwmlRNwfT_Sk8bS_5Az5SfAxF7D8foOGCnwRvZbZPIkJmJ116-UqPuvWRX1JmOTHYAKsXd1NAFuVG4vcI1VNpg7ibMItOspccE1w074RTnwnO8HU89W8s9e",
+          "width": 4032
+        }
+      ],
+      "place_id": "ChIJN649Tca01okR5wtXN68BtZ0",
+      "plus_code": {
+        "compound_code": "49HC+XV Rochester, NY, USA",
+        "global_code": "87M449HC+XV"
+      },
+      "rating": 3.9,
+      "reference": "ChIJN649Tca01okR5wtXN68BtZ0",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ],
+      "user_ratings_total": 20
+    },
+    {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Rochester, NY 14623, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.0857658,
+          "lng": -77.6690389
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.0875777802915,
+            "lng": -77.66778621970849
+          },
+          "southwest": {
+            "lat": 43.0848798197085,
+            "lng": -77.67048418029151
+          }
+        }
+      },
+      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon_background_color": "#7B9EB0",
+      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+      "name": "Residence Hall D",
+      "category": "Residence Hall",
+      "photos": [
+        {
+          "height": 3096,
+          "html_attributions": [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/106335618765882348963\"\u003eMiguel Nikolai\u003c/a\u003e"
+          ],
+          "photo_reference": "AU_ZVEFZmMk2DSup0tmb_yB4ZQ-DI4VTFfhmcmiNBA3-Dcds97vyIPfrUsqxyVGysRS82rPrroF1yzWEdCD0cdQQJUSqsHrYGeH6YKLslwWXpszEsFg9Ee6TBrdWXLkBUa0IQqAae13MPlB7m9hkK8y_LYpsGV0fr4FrzbHDRQgBhyQdZriKZyVvDYqFfybvvlpnuPdm-dExY3lqvNYS2-MB9IWIWWcLo66QL7PGvvTmiNWalbP4Vz5yaljzDBDHKDh0AsNVrh3bq-s75BsfhOqtiiVewfXH-NxntPqWQlMhCDXZRVwmO__vsh-aLgHrO65GFCfIpWPIR_Q-tvjLWmqlGuoz6DI8nltPlUobZO6fiAvSht1zpFbgxJrWsrttqD7aiIYYYfSjjT28wPyJDVGtlPBGZabR0QwbSGJx58DaGQbUrw",
+          "width": 4128
+        }
+      ],
+      "place_id": "ChIJa6-Nw4lM0YkRjIobdoINAyY",
+      "plus_code": {
+        "compound_code": "38PJ+89 Rochester, NY, USA",
+        "global_code": "87M438PJ+89"
+      },
+      "rating": 5,
+      "reference": "ChIJa6-Nw4lM0YkRjIobdoINAyY",
+      "types": [
+        "establishment",
+        "point_of_interest"
       ],
       "user_ratings_total": 2
     },
     {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "940 Mt Hope Ave, Rochester, NY 14620, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1309878,
-          "lng": -77.6144768
+      "business_status" : "OPERATIONAL",
+      "formatted_address" : "500 Wilson Blvd, Rochester, NY 14627, USA",
+      "geometry" :
+      {
+        "location" :
+        {
+          "lat" : 43.1289908,
+          "lng" : -77.6290382
         },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1324372802915,
-            "lng": -77.6133411197085
+        "viewport" :
+        {
+          "northeast" :
+          {
+            "lat" : 43.1305371802915,
+            "lng" : -77.62756581970849
           },
-          "southwest": {
-            "lat": 43.1297393197085,
-            "lng": -77.6160390802915
+          "southwest" :
+          {
+            "lat" : 43.1278392197085,
+            "lng" : -77.6302637802915
           }
         }
       },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
-      "icon_background_color": "#13B5C7",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "Frederick Douglass Gravesite",
-      "opening_hours": {
-        "open_now": true
+      "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon_background_color" : "#7B9EB0",
+      "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+      "name" : "Douglass Dining Hall",
+      "category": "Dining Hall",
+      "opening_hours" :
+      {
+        "open_now" : true
       },
-      "photos": [
+      "photos" :
+      [
         {
-          "height": 4032,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/115127260469194458932\"\u003EGloria L. Tate\u003C/a\u003E"
+          "height" : 1080,
+          "html_attributions" :
+          [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/109810507431315101669\"\u003eAlicia Wei\u003c/a\u003e"
           ],
-          "photo_reference": "AU_ZVEEjHFIJMwvAl4gEMRlcy5HBYdtyfVyFVHxeAFcHrahaaY3M4Zjc6YnUiyLyvIJxuSliKEFFhLzMasM-gzu2FVbLBmsD9eCW8CzAJrgGRo-bXFk6oShwieeIqO7Frwnmb96VjOnUqmRx2_k5ZUAv0ml68M_QkqvqBDDyw2653Bx4RYj-Yx0Km3IrPGBdeCZMtzZr7xKS0OUsJukqSwWYcDgSvUvek9C6Ft2WNQkBYFkLemmyoooZktoBAIL4BUR_NO8rOWImj7rA95jtalfiW2b7UrRWBNERMex_71gQSl4mAQ48Ov2jDFO1EHU2w8XGe2kz-CfIMNFLz-kE9J9AJXGVbMen9_DPq35KjMHBjL_Majo-6A4uca1X3dH1ztctResgiTLeNiRTATiYCyzf_VAOV9FQodJVzRWDGvAUzNLeKRWq",
-          "width": 3024
+          "photo_reference" : "AU_ZVEHiHZCSs8ZrxwVTTuaf-47keHvn4lHYmTnURfUBdmxWRLFnLkP81h7f7_c_X66bt_qNlpBGvQ48x_rVKJgzltF4FWnSo5Szld-AE6AbcJtaZLhxyMjeql3M_tBsi2j7IsTglaz7n85H3zHzue-j_sYILTmkyPP5KNpKjK_GhgPOCc4Imtenibkqli8B5w_pWOfxdDSzdE7uFvqM7qBVC9EvRDSXQkY_h3uYngeMpjqfLcI6vYmgrFbJEcLkawuc0uqcKQjyzhkVzm7lL31xaoej3-wV9Yjduh_kBXl3yfC6qhc4XHU3-4XNM2FBoAx-0v_pMFc4HGoZDZKB0FgjcIENTfbXoCatPNrVxzuqbgGHxhcr-mukmjGxW9E2kkhmXencFbBkbV8pTEZ47ChitEcUwcmNS7Bx4tvJvXwVlUwmrRk0",
+          "width" : 1920
         }
       ],
-      "place_id": "ChIJb_F1k9u01okRu4Wme6eQ8D8",
-      "plus_code": {
-        "compound_code": "49JP+96 Rochester, NY, USA",
-        "global_code": "87M449JP+96"
+      "place_id" : "ChIJrz4yw8e01okR3eyNRv3Dn4c",
+      "plus_code" :
+      {
+        "compound_code" : "49HC+H9 Rochester, NY, USA",
+        "global_code" : "87M449HC+H9"
       },
-      "rating": 4.9,
-      "reference": "ChIJb_F1k9u01okRu4Wme6eQ8D8",
-      "types": [
+      "price_level" : 1,
+      "rating" : 4,
+      "reference" : "ChIJrz4yw8e01okR3eyNRv3Dn4c",
+      "types" :
+      [
         "establishment",
         "point_of_interest",
-        "tourist_attraction"
+        "university"
       ],
-      "user_ratings_total": 184
+      "user_ratings_total" : 172
     },
     {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "180 Reservoir Ave, Rochester, NY 14620, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.1302755,
-          "lng": -77.6046441
+      "business_status" : "OPERATIONAL",
+      "formatted_address" : "Library Rd, Rochester, NY 14611, USA",
+      "geometry" :
+      {
+        "location" :
+        {
+          "lat" : 43.130171,
+          "lng" : -77.626481
         },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1324967802915,
-            "lng": -77.600493
+        "viewport" :
+        {
+          "northeast" :
+          {
+            "lat" : 43.1312671302915,
+            "lng" : -77.6253206197085
           },
-          "southwest": {
-            "lat": 43.1297988197085,
-            "lng": -77.6046441
+          "southwest" :
+          {
+            "lat" : 43.12856916970851,
+            "lng" : -77.62801858029151
           }
         }
       },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/park-71.png",
-      "icon_background_color": "#4DB546",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/tree_pinlet",
-      "name": "Highland Park",
-      "opening_hours": {
-        "open_now": false
+      "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
+      "icon_background_color" : "#7B9EB0",
+      "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+      "name" : "Danforth Dining Hall",
+      "category": "Dining Hall",
+      "opening_hours" :
+      {
+        "open_now" : false
       },
-      "photos": [
+      "photos" :
+      [
         {
-          "height": 3024,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/108673756614390294621\"\u003EKathleen Gavin\u003C/a\u003E"
+          "height" : 2000,
+          "html_attributions" :
+          [
+            "\u003ca href=\"https://maps.google.com/maps/contrib/106824774681489688398\"\u003efrankie huang\u003c/a\u003e"
           ],
-          "photo_reference": "AU_ZVEHOI6i8PCXh1zarybALIrzTYafx4Np1Zbs8ulL1oLXu_aLQyT5SpAvfqoVFlkzKjyy9ZO0VyEW6yyrG6AIHt_CWyqpzCpMWm48xbxV9ZJNoSAstVZfZ9-68SsKdW62EJ0XIZ2Wg4bq5AwfTGfd9jb8sbfCYTsA2i0osY18kn0SSM3oAe1VHiQC1ICH5lBK-bfj_c3hry1r3rqmMwerClRou0WTfEbObBvu4fQoUaR6XcCOM0LTPHX4-Uy6kh3xXuh6rNzrhYzVExTLavqkCkFTCCqjpJPZDONgpbBSZ-aBIPAsvDx5BQ_Sgu7p-O9cqe_xDaStNnay2f2_gZks8SqA8Yi9sVZO1b5Aab-XtcmrJ9ePdcXoOBm6Y7wn9ylqvmIUEL06IOZhsA30ijynwRjol8OvrQJ6OlBmQVVHzV6pNZw",
-          "width": 4032
+          "photo_reference" : "AU_ZVEGIXNbw_4dDaDoSqeKgZLR-U-L02cUOkh-Bh39rNc1m_Eb7s5qnHpr6Hr01r2UPVrH0iKNe4thCCJCW7LInOwnW4Tebe5hWGmg3huqtvesFXmIKR-5IFcg4HQQNeq2cGKdG9s3p2MbngDcdZ5FLOF_8R2HcQdx1ojCHTZC9uW4AYJSPCeuOgWKXPabRskPbcxk35aqiI_6hFAFbGWHquU7IcsqXJm8KTV5VDCQtCkY-ugH7PXINM68Pj1zJTD59ba3TnZAT4NWIdrAYtHG4wuwQIVCQlTmGdIhleB9XJshveKEpzZBkAOyJG_CjgObz-xPniRcEBtzWzBAV40o7RnjXa5zB7aU8RFP9De7B9658dj7Hnbqi3PI-7npT87VnFhoFop_6zRmVg6J_0ja5I1xJ3Eb66KNRplr4B4eQLfGDptRg",
+          "width" : 4000
         }
       ],
-      "place_id": "ChIJOYUVZCC11okRSjAAxfO1UlY",
-      "plus_code": {
-        "compound_code": "49JW+44 Rochester, NY, USA",
-        "global_code": "87M449JW+44"
+      "place_id" : "ChIJ7T_eXca01okR5SyR_qWQ09Y",
+      "plus_code" :
+      {
+        "compound_code" : "49JF+3C Rochester, NY, USA",
+        "global_code" : "87M449JF+3C"
       },
-      "rating": 4.8,
-      "reference": "ChIJOYUVZCC11okRSjAAxfO1UlY",
-      "types": [
+      "price_level" : 1,
+      "rating" : 4.1,
+      "reference" : "ChIJ7T_eXca01okR5SyR_qWQ09Y",
+      "types" :
+      [
         "establishment",
-        "park",
-        "point_of_interest",
-        "tourist_attraction"
+        "point_of_interest"
       ],
-      "user_ratings_total": 4438
+      "user_ratings_total" : 72
     },
     {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "4 Commercial St, Rochester, NY 14614, USA",
-      "geometry": {
-        "location": {
-          "lat": 43.161406,
-          "lng": -77.6154138
+      "business_status" : "OPERATIONAL",
+      "formatted_address" : "Rochester, NY 14642, USA",
+      "geometry" :
+      {
+        "location" :
+        {
+          "lat" : 43.1230693,
+          "lng" : -77.62497230000001
         },
-        "viewport": {
-          "northeast": {
-            "lat": 43.1625492302915,
-            "lng": -77.6140298697085
+        "viewport" :
+        {
+          "northeast" :
+          {
+            "lat" : 43.1244049802915,
+            "lng" : -77.6233254697085
           },
-          "southwest": {
-            "lat": 43.1598512697085,
-            "lng": -77.6167278302915
+          "southwest" :
+          {
+            "lat" : 43.1217070197085,
+            "lng" : -77.62602343029151
           }
         }
       },
-      "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/generic_business-71.png",
-      "icon_background_color": "#13B5C7",
-      "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
-      "name": "High Falls",
-      "opening_hours": {
-        "open_now": true
+      "icon" : "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/school-71.png",
+      "icon_background_color" : "#7B9EB0",
+      "icon_mask_base_uri" : "https://maps.gstatic.com/mapfiles/place_api/icons/v2/school_pinlet",
+      "name" : "Dining Services",
+      "category": "Dining Hall",
+      "place_id" : "ChIJVVVVBcy01okR6SsjURsFENE",
+      "plus_code" :
+      {
+        "compound_code" : "49FG+62 Rochester, NY, USA",
+        "global_code" : "87M449FG+62"
       },
-      "photos": [
-        {
-          "height": 1463,
-          "html_attributions": [
-            "\u003Ca href=\"https://maps.google.com/maps/contrib/102788042712504705049\"\u003EHaytham Alsmadi\u003C/a\u003E"
-          ],
-          "photo_reference": "AU_ZVEHFZsI5k5t9uMUTWjxuxKmkudk8UnXEKLB5RHiAPdLj80Xx0xGrbOL2jCAXw2L3cA1Px90FsNwopChn6WJYSnV0a2IXleOkwtDfNlFaFVw40BAzJrVl00txYsgC5kCYtkBmdj6PN0sM2ft3y6_-xJdA97OlU5GO1MXocq1JrvyOCCUBTo03dyBxqJhQnFVf71pdnjZg6PzuVplGS0bb6A3AATPhdt8tdgY3x0Qhgd2hpTYRwQ-2D1PBNiyTB7pJWbIQDvJUxxNick2KtLm4r9OrJkiglaZEsQcMnP53dHFj4BpuehuSip1Ut9ZhXriKcoJJ2X5qYUkQQS5xd97Bhh6Pw0X-vo_zJLaDGyF-oximIDIlvTXvMNad7HQuRlLExBzOJys-PstNi7jMGC4Ium5Y3FhPORlzsSh401ZaahuIB44",
-          "width": 2048
-        }
-      ],
-      "place_id": "ChIJe73o4VO01okRt8A8pRnpgEQ",
-      "plus_code": {
-        "compound_code": "596M+HR Rochester, NY, USA",
-        "global_code": "87M4596M+HR"
-      },
-      "rating": 4.5,
-      "reference": "ChIJe73o4VO01okRt8A8pRnpgEQ",
-      "types": [
+      "rating" : 1,
+      "reference" : "ChIJVVVVBcy01okR6SsjURsFENE",
+      "types" :
+      [
         "establishment",
-        "point_of_interest",
-        "tourist_attraction"
+        "point_of_interest"
       ],
-      "user_ratings_total": 1302
+      "user_ratings_total" : 1
     }
   ],
-  "status": "OK"
+  "status" : "OK"
 }
+
+
+
