@@ -43,7 +43,7 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
     var selectedPlaceForDialog by remember { mutableStateOf<Place?>(null) }
 
     val urCoordinates = LatLng(43.1284, -77.6289)
-    val cameraPositionState = rememberCameraPositionState { position = CameraPosition.fromLatLngZoom(urCoordinates, 14f) }
+    val cameraPositionState = rememberCameraPositionState { position = CameraPosition.fromLatLngZoom(urCoordinates, 15f) }
 
     Box(modifier = Modifier.fillMaxSize()) {
         // map
@@ -65,7 +65,7 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
         }
 
         // 2. Dropdown menu
-        Box(modifier = Modifier.padding(16.dp).align(Alignment.TopStart)) {
+        Box(modifier = Modifier.padding(17.dp).align(Alignment.TopStart)) {
             ElevatedFilterChip(
                 selected = true,
                 onClick = { expanded = true },
@@ -109,7 +109,6 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
                         Text(text = "Rating: ${place.rating ?: "N/A"} ⭐", style = MaterialTheme.typography.bodyLarge)
                         Text(text = "Category: ${place.category}", style = MaterialTheme.typography.bodyMedium)
                         Spacer(modifier = Modifier.height(4.dp))
-                        Text(text = "A great place on campus to visit.", style = MaterialTheme.typography.bodySmall)
                     }
                 },
                 confirmButton = {

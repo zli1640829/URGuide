@@ -4,4 +4,27 @@
     <string name="nav_places">Places</string>
     <string name="nav_settings">Settings</string>
     <string name="welcome_message">Explore Rochester</string>
+    <string name="label_rating">Rating: </string>
+    <string name="label_category">Category: </string>
+    <string name="btn_navigate">Start Navigation</string>
+    <string name="description_placeholder">This is a key location at the University of Rochester. Experience the campus life and Meliora spirit here.</string>
+    <string name="back_button">Back</string>
+    <string name="University_of_Rochester__Warner_School_of_Education_and_Human_Development">Teacher hideout</string>
+    <string name="Computer_Studies_Building">404: Sleep Not Found</string>
+    <string name="University_of_Rochester_School_of_Medicine_and_Dentistry">Future MDs\' maze</string>
+    <string name="Rochester_Educational_Opportunity_Center_REOC">New beginnings</string>
+    <string name="University_of_Rochester_Information_Technology_Suite_3.100">Did you restart it?</string>
+    <string name="Department_of_Electrical_and_Computer_Engineering__University_of_Rochester">Voltage and tears</string>
+    <string name="Meliora_Hall">Inside your head</string>
+    <string name="Department_of_Economics__University_of_Rochester">Supply and demand</string>
+    <string name="Wilson_Commons">Flag lounge vibes</string>
+    <string name="University_of_Rochester_Press">Scholarly vibes</string>
+    <string name="Department_of_Earth_amp_Environmental_Sciences__University_of_Rochester">They like rocks</string>
+    <string name="Department_of_Information_Technology__University_of_Rochester">Server room chill</string>
+    <string name="Simon_Business_School">Suit up or ship out</string>
+    <string name="University_of_Rochester_FirstYear_Housing">Freshmen chaos</string>
+    <string name="Susan_B._Anthony_Hall">Classic Sue B life</string>
+    <string name="Genesee_Hall">The fancy dorm</string>
+    <string name="Douglass_Dining_Hall">Culinary tragedy</string>
+    <string name="Danforth_Dining_Hall">Actually edible</string>
 </resources>

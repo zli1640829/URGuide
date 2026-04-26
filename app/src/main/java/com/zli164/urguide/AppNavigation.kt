@@ -7,10 +7,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import com.zli164.urguide.ui.screens.DetailScreen
 import com.zli164.urguide.ui.screens.HomeScreen
 
 
@@ -35,9 +38,16 @@ fun URTourApp(viewModel: MainViewModel) {
             startDestination = Screen.Home.route,
             modifier = Modifier.padding(innerPadding)
         ) {
-            composable(Screen.Home.route) { HomeScreen(navController, viewModel) }
-
-            composable(Screen.ApiA_List.route) { ListScreen(navController) }
+            composable("home") {
+                HomeScreen(navController, viewModel = viewModel)
+            }
+            composable(
+                route = "detail/{placeName}",
+                arguments = listOf(navArgument("placeName") { type = NavType.StringType })
+            ) { backStackEntry ->
+                val name = backStackEntry.arguments?.getString("placeName")
+                DetailScreen(navController, viewModel = viewModel, placeName = name)
+            }
 
 //            composable(Screen.ApiB_Detail.route) { backStackEntry ->
 //                val placeId = backStackEntry.arguments?.getString("placeId")
