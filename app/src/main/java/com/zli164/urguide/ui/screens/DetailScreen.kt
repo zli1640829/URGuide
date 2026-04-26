@@ -2,6 +2,7 @@ package com.zli164.urguide.ui.screens
 
 import android.content.Intent
 import android.net.Uri
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -13,7 +14,10 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
@@ -24,6 +28,19 @@ import androidx.navigation.NavController
 import coil.compose.AsyncImage
 import com.zli164.urguide.MainViewModel
 import com.zli164.urguide.R
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.Text
+import androidx.compose.runtime.*
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.unit.dp
+import com.zli164.urguide.ui.animations.InteractiveStarRating
+import com.zli164.urguide.ui.animations.ThumbUpAnimationOverlay
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -35,6 +52,9 @@ fun DetailScreen(
     val context = LocalContext.current
     val places by viewModel.places.collectAsState()
     val place = places.find { it.name == placeName }
+    var reviewText by remember { mutableStateOf("") }
+    var reviewRating by remember { mutableStateOf(5) }
+    var showSuccessAnimation by remember { mutableStateOf(false) }
 
     val customDescription = remember(place?.name) {
         place?.name?.let { name ->
@@ -46,85 +66,163 @@ fun DetailScreen(
             if (resId != 0) context.getString(resId) else null
         }
     }
-
-    Scaffold(
-        topBar = {
-            TopAppBar(
-                title = { Text(place?.name ?: "Detail") },
-                navigationIcon = {
-                    IconButton(onClick = { navController.popBackStack() }) {
-                        Icon(Icons.Default.ArrowBack, contentDescription = stringResource(R.string.back_button))
-                    }
-                }
-            )
-        }
-    ) { padding ->
-        if (place == null) {
-            Box(modifier = Modifier.fillMaxSize(), contentAlignment = androidx.compose.ui.Alignment.Center) {
-                Text("Place not found")
-            }
-        } else {
-            Column(
-                modifier = Modifier
-                    .padding(padding)
-                    .fillMaxSize()
-                    .verticalScroll(rememberScrollState())
-            ) {
-                AsyncImage(
-                    model = place.photoUrl ?: "https://via.placeholder.com/800x400.png?text=No+Image",
-                    contentDescription = null,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(250.dp),
-                    contentScale = ContentScale.Crop
-                )
-
-                Column(modifier = Modifier.padding(16.dp)) {
-
-                    Surface(
-                        color = MaterialTheme.colorScheme.secondaryContainer,
-                        shape = MaterialTheme.shapes.small,
-                        modifier = Modifier.padding(vertical = 8.dp)
-                    ) {
-                        Text(
-                            text = "${stringResource(R.string.label_category)} ${place.category}",
-                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-                            style = MaterialTheme.typography.labelLarge
-                        )
-                    }
-
-                    Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                        Text(
-                            text = "${stringResource(R.string.label_rating)} ${place.rating ?: "N/A"}",
-                            style = MaterialTheme.typography.bodyLarge
-                        )
-                        repeat(5) { index ->
-                            val color = if (index < (place.rating ?: 0.0).toInt())
-                                MaterialTheme.colorScheme.primary
-                            else
-                                MaterialTheme.colorScheme.outlineVariant
-                            Text("⭐", color = androidx.compose.ui.graphics.Color.Unspecified)
+    Box(modifier = Modifier.fillMaxSize()) {
+        Scaffold(
+            topBar = {
+                TopAppBar(
+                    title = { Text(place?.name ?: "Detail") },
+                    navigationIcon = {
+                        IconButton(onClick = { navController.popBackStack() }) {
+                            Icon(
+                                Icons.Default.ArrowBack,
+                                contentDescription = stringResource(R.string.back_button)
+                            )
                         }
                     }
-
-                    Divider(modifier = Modifier.padding(vertical = 16.dp))
-
-                    Text(
-                        text = "About",
-                        style = MaterialTheme.typography.titleLarge,
-                        fontWeight = FontWeight.Bold
+                )
+            }
+        ) { padding ->
+            if (place == null) {
+                Box(
+                    modifier = Modifier.fillMaxSize(),
+                    contentAlignment = androidx.compose.ui.Alignment.Center
+                ) {
+                    Text("Place not found")
+                }
+            } else {
+                Column(
+                    modifier = Modifier
+                        .padding(padding)
+                        .fillMaxSize()
+                        .verticalScroll(rememberScrollState())
+                ) {
+                    AsyncImage(
+                        model = place.photoUrl
+                            ?: "https://via.placeholder.com/800x400.png?text=No+Image",
+                        contentDescription = null,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(250.dp),
+                        contentScale = ContentScale.Crop
                     )
-                    Text(
-                        text = customDescription ?: stringResource(R.string.description_placeholder),
-                        style = MaterialTheme.typography.bodyMedium,
-                        modifier = Modifier.padding(top = 8.dp),
 
-                        color = if (place.name.contains("Douglass")) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
-                    )
-                    Spacer(modifier = Modifier.height(32.dp))
+                    Column(modifier = Modifier.padding(16.dp)) {
 
+                        Surface(
+                            color = MaterialTheme.colorScheme.secondaryContainer,
+                            shape = MaterialTheme.shapes.small,
+                            modifier = Modifier.padding(vertical = 8.dp)
+                        ) {
+                            Text(
+                                text = "${stringResource(R.string.label_category)} ${place.category}",
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+                                style = MaterialTheme.typography.labelLarge
+                            )
+                        }
+
+                        Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                            Text(
+                                text = "${stringResource(R.string.label_rating)} ${place.rating ?: "N/A"}",
+                                style = MaterialTheme.typography.bodyLarge
+                            )
+                            repeat(5) { index ->
+                                val color = if (index < (place.rating ?: 0.0).toInt())
+                                    MaterialTheme.colorScheme.primary
+                                else
+                                    MaterialTheme.colorScheme.outlineVariant
+                                Text("⭐", color = androidx.compose.ui.graphics.Color.Unspecified)
+                            }
+                        }
+
+                        Divider(modifier = Modifier.padding(vertical = 16.dp))
+
+                        Text(
+                            text = "About",
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold
+                        )
+                        Text(
+                            text = customDescription
+                                ?: stringResource(R.string.description_placeholder),
+                            style = MaterialTheme.typography.bodyMedium,
+                            modifier = Modifier.padding(top = 8.dp),
+
+                            color = if (place.name.contains("Douglass")) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
+                        )
+                        Spacer(modifier = Modifier.height(32.dp))
+
+                        Divider(modifier = Modifier.padding(vertical = 16.dp))
+                        Text(
+                            "Reviews",
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold
+                        )
+
+                        // 1. existed comments
+                        val safeReviews = place.reviews.orEmpty()
+                        if (safeReviews.isEmpty()) {
+                            Text(
+                                "No reviews yet. Be the first to review!",
+                                modifier = Modifier.padding(top = 8.dp)
+                            )
+                        } else {
+                            safeReviews.forEach { review ->
+                                Card(
+                                    modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
+                                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                                ) {
+                                    Column(modifier = Modifier.padding(12.dp)) {
+                                        Row(verticalAlignment = Alignment.CenterVertically) {
+                                            Text(review.author, fontWeight = FontWeight.Bold)
+                                            Spacer(modifier = Modifier.width(8.dp))
+                                            Text("⭐ ${review.rating}")
+                                        }
+                                        Text(review.text, modifier = Modifier.padding(top = 4.dp))
+                                    }
+                                }
+                            }
+                        }
+
+                        // 2. new comment
+                        var reviewText by remember { mutableStateOf("") }
+                        var reviewRating by remember { mutableStateOf(5) }
+
+                        OutlinedTextField(
+                            value = reviewText,
+                            onValueChange = { reviewText = it },
+                            label = { Text("Write a review...") },
+                            modifier = Modifier.fillMaxWidth().padding(top = 16.dp)
+                        )
+
+                        Row(
+                            modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            InteractiveStarRating(
+                                rating = reviewRating,
+                                onRatingChange = { newRating -> reviewRating = newRating }
+                            )
+
+                            Button(onClick = {
+                                if (reviewText.isNotBlank()) {
+                                    viewModel.submitReview(place.name, reviewRating, reviewText)
+                                    reviewText = ""
+                                    showSuccessAnimation = true
+                                }
+                            }) {
+                                Text("Submit")
+                            }
+                        }
+
+                    }
                 }
             }
         }
+        ThumbUpAnimationOverlay(
+            show = showSuccessAnimation,
+            onAnimationComplete = { showSuccessAnimation = false }
+        )
     }
 }
+

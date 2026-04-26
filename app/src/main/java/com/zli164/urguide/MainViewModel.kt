@@ -7,6 +7,7 @@ import androidx.lifecycle.viewModelScope
 import com.google.gson.Gson
 import com.zli164.urguide.model.Place
 import com.zli164.urguide.model.PlaceResponse
+import com.zli164.urguide.model.Review
 import com.zli164.urguide.network.RetrofitClient
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -15,6 +16,7 @@ import java.io.InputStreamReader
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
+import me.xdrop.fuzzywuzzy.FuzzySearch
 
 
 class MainViewModel(application: Application) : AndroidViewModel(application) {
@@ -30,6 +32,52 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private val _places = MutableStateFlow<List<Place>>(emptyList())
     val places = _places.asStateFlow()
 
+    private val _userName = MutableStateFlow("default")
+    val userName = _userName.asStateFlow()
+
+    private val _searchQuery = MutableStateFlow("")
+    val searchQuery = _searchQuery.asStateFlow()
+
+    fun updateSearchQuery(query: String) {
+        _searchQuery.value = query
+        applyFilter()
+    }
+    private fun applyFilter() {
+        // first according to category
+        val filteredByCategory = if (_selectedCategory.value == "All") {
+            _allPlaces.value
+        } else {
+            _allPlaces.value.filter { it.category == _selectedCategory.value }
+        }
+
+        // then according to searching keywords
+        if (_searchQuery.value.isBlank()) {
+            _places.value = filteredByCategory
+        } else {
+            _places.value = filteredByCategory.filter { place ->
+                // match success with score > 60
+                val ratio = FuzzySearch.partialRatio(_searchQuery.value.lowercase(), place.name.lowercase())
+                ratio > 60
+            }
+        }
+    }
+
+    fun submitReview(placeName: String, rating: Int, comment: String) {
+        val currentPlaces = _allPlaces.value.toMutableList()
+        val index = currentPlaces.indexOfFirst { it.name == placeName }
+
+        if (index != -1) {
+            val place = currentPlaces[index]
+            val newReview = Review(author = _userName.value, rating = rating, text = comment)
+
+            val safeReviews = place.reviews ?: emptyList()
+            val updatedPlace = place.copy(reviews = safeReviews + newReview)
+            currentPlaces[index] = updatedPlace
+
+            _allPlaces.value = currentPlaces
+            applyFilter() // refresh UI
+        }
+    }
     init {
         refreshData()
     }
@@ -44,13 +92,6 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         applyFilter()
     }
 
-    private fun applyFilter() {
-        if (_selectedCategory.value == "All") {
-            _places.value = _allPlaces.value
-        } else {
-            _places.value = _allPlaces.value.filter { it.category == _selectedCategory.value }
-        }
-    }
 
     private fun refreshData() {
         viewModelScope.launch {

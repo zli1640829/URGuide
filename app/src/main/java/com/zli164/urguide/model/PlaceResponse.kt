@@ -11,15 +11,20 @@ data class PlaceResponse(
 )
 
 // information of the specific location
+data class Review(
+    val author: String,
+    val rating: Int,
+    val text: String
+)
+
 data class Place(
     val name: String,
     val rating: Double?,
     val category: String? = "Unknown",
     val photoUrl: String? = null,
-    @SerializedName("formatted_address")
-    val address: String?,
     val geometry: Geometry,
-    val photos: List<Photo>? = null
+    val photos: List<Photo>? = null,
+    val reviews: List<Review>? = emptyList()
 )
 
 data class Geometry(

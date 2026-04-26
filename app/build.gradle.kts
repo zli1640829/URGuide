@@ -73,4 +73,5 @@ dependencies {
     implementation("com.google.maps.android:maps-compose:4.3.3")
     // Maps Compose Utility
     implementation("com.google.maps.android:maps-compose-utils:4.3.3")
+    implementation("me.xdrop:fuzzywuzzy:1.4.0")
 }
