@@ -45,7 +45,7 @@ fun InfoScreen(navController: NavController) {
             verticalArrangement = Arrangement.Center
         ) {
             Image(
-                painter = painterResource(id = R.drawable.ic_launcher_foreground),
+                painter = painterResource(id = R.drawable.rochester_r),
                 contentDescription = stringResource(R.string.desc_app_icon),
                 modifier = Modifier
                     .size(120.dp)
