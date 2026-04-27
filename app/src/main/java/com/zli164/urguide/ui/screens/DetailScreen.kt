@@ -69,7 +69,7 @@ fun DetailScreen(
         Scaffold(
             topBar = {
                 TopAppBar(
-                    title = { Text(place?.name ?: "Detail") },
+                    title = { Text(place?.name ?: stringResource(R.string.title_detail_fallback)) },
                     navigationIcon = {
                         IconButton(onClick = { navController.popBackStack() }) {
                             Icon(
@@ -86,7 +86,7 @@ fun DetailScreen(
                     modifier = Modifier.fillMaxSize(),
                     contentAlignment = androidx.compose.ui.Alignment.Center
                 ) {
-                    Text("Place not found")
+                    Text(stringResource(R.string.place_not_found))
                 }
             } else {
                 Column(
@@ -136,7 +136,7 @@ fun DetailScreen(
                         Divider(modifier = Modifier.padding(vertical = 16.dp))
 
                         Text(
-                            text = "About",
+                            text = stringResource(R.string.title_about),
                             style = MaterialTheme.typography.titleLarge,
                             fontWeight = FontWeight.Bold
                         )
@@ -152,7 +152,7 @@ fun DetailScreen(
 
                         Divider(modifier = Modifier.padding(vertical = 16.dp))
                         Text(
-                            "Reviews",
+                            stringResource(R.string.title_reviews),
                             style = MaterialTheme.typography.titleLarge,
                             fontWeight = FontWeight.Bold
                         )
@@ -161,7 +161,7 @@ fun DetailScreen(
                         val safeReviews = place.reviews.orEmpty()
                         if (safeReviews.isEmpty()) {
                             Text(
-                                "No reviews yet. Be the first to review!",
+                                stringResource(R.string.no_reviews),
                                 modifier = Modifier.padding(top = 8.dp)
                             )
                         } else {
@@ -174,7 +174,7 @@ fun DetailScreen(
                                         Row(verticalAlignment = Alignment.CenterVertically) {
                                             Text(review.author, fontWeight = FontWeight.Bold)
                                             Spacer(modifier = Modifier.width(8.dp))
-                                            Text("⭐ ${review.rating}")
+                                            Text(stringResource(R.string.rating_star_format, review.rating))
                                         }
                                         Text(review.text, modifier = Modifier.padding(top = 4.dp))
                                     }
@@ -189,11 +189,11 @@ fun DetailScreen(
                         OutlinedTextField(
                             value = reviewText,
                             onValueChange = { reviewText = it },
-                            label = { Text("Write a review...") },
+                            label = { Text(stringResource(R.string.write_review)) },
                             modifier = Modifier.fillMaxWidth().padding(top = 16.dp)
                         )
                         Text(
-                            text = "Posting as: $currentUserName",
+                            text = stringResource(R.string.posting_as, currentUserName),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.primary,
                             modifier = Modifier.padding(top = 4.dp)
@@ -216,7 +216,7 @@ fun DetailScreen(
                                     showSuccessAnimation = true
                                 }
                             }) {
-                                Text("Submit")
+                                Text(stringResource(R.string.btn_submit))
                             }
                         }
 
@@ -230,4 +230,3 @@ fun DetailScreen(
         )
     }
 }
-

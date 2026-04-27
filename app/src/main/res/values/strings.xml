@@ -38,4 +38,60 @@
     <string name="header_tos">Terms of Service</string>
     <string name="content_tos">This application is developed as an academic project for CSC 214. It is provided "as is" without warranty of any kind. Data accuracy is dependent on third-party APIs.</string>
     <string name="header_attributions">Attributions &amp; Open Source</string>
+
+    <string name="title_detail_fallback">Detail</string>
+    <string name="place_not_found">Place not found</string>
+    <string name="title_about">About</string>
+    <string name="title_reviews">Reviews</string>
+    <string name="no_reviews">No reviews yet. Be the first to review!</string>
+    <string name="write_review">Write a review...</string>
+    <string name="posting_as">Posting as: %1$s</string>
+    <string name="btn_submit">Submit</string>
+
+    <string name="category_all">All</string>
+    <string name="category_dining_hall">Dining Hall</string>
+    <string name="category_class_room">Class Room</string>
+    <string name="category_residence_hall">Residence Hall</string>
+    <string name="filter_label">Filter: %1$s</string>
+    <string name="desc_drop_down">Drop Down</string>
+    <string name="desc_place_photo">Place Photo</string>
+    <string name="rating_format">Rating: %1$s ⭐</string>
+    <string name="category_format">Category: %1$s</string>
+    <string name="btn_view_details">View Details</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="desc_back">Back</string>
+    <string name="desc_app_icon">App Icon</string>
+
+    <string name="attr_google_places_title">Google Places API</string>
+    <string name="attr_google_places_desc">Used for fetching location data, categories, and photos.</string>
+    <string name="attr_maps_sdk_title">Maps SDK for Android</string>
+    <string name="attr_maps_sdk_desc">Provided by Google for rendering interactive campus maps.</string>
+    <string name="attr_coil_title">Coil</string>
+    <string name="attr_coil_desc">Image loading library for Android, backed by Kotlin Coroutines.</string>
+    <string name="attr_fuzzywuzzy_title">FuzzyWuzzy</string>
+    <string name="attr_fuzzywuzzy_desc">Fuzzy string matching algorithm used for the smart search feature.</string>
+    <string name="attr_retrofit_title">Retrofit &amp; Gson</string>
+    <string name="attr_retrofit_desc">Type-safe HTTP client and JSON serialization by Square and Google.</string>
+    <string name="attr_gemini_title">Gemini AI</string>
+    <string name="attr_gemini_desc">Assisted in architecture design, logic debugging, and Compose UI generation.</string>
+
+    <string name="search_placeholder">Search places (e.g. Libary)...</string>
+    <string name="desc_clear">Clear</string>
+    <string name="unknown_category">Unknown</string>
+    <string name="rating_star_format">⭐ %1$s</string>
+
+    <string name="title_settings">Settings</string>
+    <string name="setting_data_source">Data Source</string>
+    <string name="data_source_local">Reading from local file</string>
+    <string name="data_source_api">Fetching from live API</string>
+    <string name="setting_reviewer_name">Reviewer Name</string>
+    <string name="setting_theme">Theme</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="setting_language">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_chinese">中文</string>
+    <string name="btn_about_app">About App Info</string>
+    <string name="btn_legal_attributions">Legal &amp; Attributions</string>
 </resources>

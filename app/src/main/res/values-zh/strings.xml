@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">UR 导览</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_places">地点</string>
+    <string name="nav_settings">设置</string>
+    <string name="welcome_message">探索罗切斯特</string>
+    <string name="label_rating">评分：</string>
+    <string name="label_category">类别：</string>
+    <string name="btn_navigate">开始导航</string>
+    <string name="description_placeholder">这是罗切斯特大学的一个重要地点。在这里体验校园生活和 Meliora 精神。</string>
+    <string name="back_button">返回</string>
+    <string name="University_of_Rochester__Warner_School_of_Education_and_Human_Development">教师藏身处</string>
+    <string name="Computer_Studies_Building">404: 找不到睡眠</string>
+    <string name="University_of_Rochester_School_of_Medicine_and_Dentistry">未来医生的迷宫</string>
+    <string name="Rochester_Educational_Opportunity_Center_REOC">新的开始</string>
+    <string name="University_of_Rochester_Information_Technology_Suite_3.100">你重启了吗？</string>
+    <string name="Department_of_Electrical_and_Computer_Engineering__University_of_Rochester">电压与眼泪</string>
+    <string name="Meliora_Hall">在你脑海中</string>
+    <string name="Department_of_Economics__University_of_Rochester">供给与需求</string>
+    <string name="Wilson_Commons">旗帜休息室的氛围</string>
+    <string name="University_of_Rochester_Press">学术氛围</string>
+    <string name="Department_of_Earth_amp_Environmental_Sciences__University_of_Rochester">他们喜欢石头</string>
+    <string name="Department_of_Information_Technology__University_of_Rochester">凉爽的机房</string>
+    <string name="Simon_Business_School">穿上西装，否则滚蛋</string>
+    <string name="University_of_Rochester_FirstYear_Housing">新生的混乱</string>
+    <string name="Susan_B._Anthony_Hall">经典的 Sue B 生活</string>
+    <string name="Genesee_Hall">豪华宿舍</string>
+    <string name="Douglass_Dining_Hall">烹饪悲剧</string>
+    <string name="Danforth_Dining_Hall">居然能吃</string>
+    <string name="no_results">未找到结果</string>
+    <string name="title_list">UR 地点列表</string>
+    <string name="title_info">应用信息</string>
+    <string name="app_version">版本：1.0.0</string>
+    <string name="app_build">构建：20260429</string>
+    <string name="app_name_display">UR 指南</string>
+    <string name="copyright">© 2026 Zhiheng Li. 保留所有权利。</string>
+    <string name="title_legal">法律与归属</string>
+    <string name="header_tos">服务条款</string>
+    <string name="content_tos">本应用是作为 CSC 214 的学术项目开发的。按“原样”提供，不附带任何形式的保证。数据准确性依赖于第三方 API。</string>
+    <string name="header_attributions">归属与开源</string>
+
+    <string name="title_detail_fallback">详情</string>
+    <string name="place_not_found">未找到地点</string>
+    <string name="title_about">关于</string>
+    <string name="title_reviews">评论</string>
+    <string name="no_reviews">暂无评论。来抢沙发吧！</string>
+    <string name="write_review">写评论...</string>
+    <string name="posting_as">以 %1$s 的身份发布</string>
+    <string name="btn_submit">提交</string>
+
+    <string name="category_all">全部</string>
+    <string name="category_dining_hall">食堂</string>
+    <string name="category_class_room">教室</string>
+    <string name="category_residence_hall">宿舍</string>
+    <string name="filter_label">筛选：%1$s</string>
+    <string name="desc_drop_down">下拉菜单</string>
+    <string name="desc_place_photo">地点照片</string>
+    <string name="rating_format">评分：%1$s ⭐</string>
+    <string name="category_format">类别：%1$s</string>
+    <string name="btn_view_details">查看详情</string>
+    <string name="btn_cancel">取消</string>
+
+    <string name="desc_back">返回</string>
+    <string name="desc_app_icon">应用图标</string>
+
+    <string name="attr_google_places_title">Google Places API</string>
+    <string name="attr_google_places_desc">用于获取位置数据、类别和照片。</string>
+    <string name="attr_maps_sdk_title">Maps SDK for Android</string>
+    <string name="attr_maps_sdk_desc">由 Google 提供，用于渲染交互式校园地图。</string>
+    <string name="attr_coil_title">Coil</string>
+    <string name="attr_coil_desc">Android 图像加载库，由 Kotlin 协程提供支持。</string>
+    <string name="attr_fuzzywuzzy_title">FuzzyWuzzy</string>
+    <string name="attr_fuzzywuzzy_desc">模糊字符串匹配算法，用于智能搜索功能。</string>
+    <string name="attr_retrofit_title">Retrofit &amp; Gson</string>
+    <string name="attr_retrofit_desc">Square 和 Google 提供的类型安全 HTTP 客户端和 JSON 序列化库。</string>
+    <string name="attr_gemini_title">Gemini AI</string>
+    <string name="attr_gemini_desc">协助进行架构设计、逻辑调试和 Compose UI 生成。</string>
+
+    <string name="search_placeholder">搜索地点（如：图书馆）...</string>
+    <string name="desc_clear">清除</string>
+    <string name="unknown_category">未知</string>
+    <string name="rating_star_format">⭐ %1$s</string>
+
+    <string name="title_settings">设置</string>
+    <string name="setting_data_source">数据源</string>
+    <string name="data_source_local">从本地文件读取</string>
+    <string name="data_source_api">从实时 API 获取</string>
+    <string name="setting_reviewer_name">评论者姓名</string>
+    <string name="setting_theme">主题</string>
+    <string name="theme_light">浅色模式</string>
+    <string name="theme_dark">深色模式</string>
+    <string name="setting_language">语言</string>
+    <string name="lang_english">English</string>
+    <string name="lang_chinese">中文</string>
+    <string name="btn_about_app">关于应用信息</string>
+    <string name="btn_legal_attributions">法律与归属</string>
+</resources>

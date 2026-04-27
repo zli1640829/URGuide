@@ -18,6 +18,7 @@ import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 import me.xdrop.fuzzywuzzy.FuzzySearch
 import android.content.Context
+import androidx.compose.runtime.Composable
 import com.google.gson.reflect.TypeToken
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.async
@@ -185,8 +186,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     // ask API、tag、image URL
     private suspend fun fetchAndTag(query: String, apiKey: String, categoryTag: String): List<Place> {
         return try {
-            val response = RetrofitClient.apiService.searchPlaces(query, apiKey)
+            val apiLangCode = if (_language.value == "中文") "zh-CN" else "en"
 
+            val response = RetrofitClient.apiService.searchPlaces(query, apiKey, apiLangCode)
             // initial info
             response.results.map { place ->
 
@@ -205,6 +207,17 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         } catch (e: Exception) {
             Log.e("ViewModel", "Failed to fetch category: $categoryTag", e)
             emptyList()
+        }
+    }
+
+    @Composable
+    fun translateCategory(category: String): String {
+        return when (category) {
+            "All" -> "全部 (All)"
+            "Dining Hall" -> "餐厅 (Dining Hall)"
+            "Class Room" -> "教学楼 (Class Room)"
+            "Residence Hall" -> "宿舍 (Residence Hall)"
+            else -> category
         }
     }
 

@@ -1,13 +1,17 @@
 package com.zli164.urguide.ui.screens
 
+import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import androidx.core.os.LocaleListCompat
 import androidx.navigation.NavController
 import com.zli164.urguide.MainViewModel
+import com.zli164.urguide.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -20,7 +24,7 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
 
     Scaffold(
         topBar = {
-            TopAppBar(title = { Text("Settings") })
+            TopAppBar(title = { Text(stringResource(R.string.title_settings)) })
         }
     ) { padding ->
         Column(
@@ -38,9 +42,9 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Column {
-                    Text("Data Source", style = MaterialTheme.typography.titleMedium)
+                    Text(stringResource(R.string.setting_data_source), style = MaterialTheme.typography.titleMedium)
                     Text(
-                        text = if (isLocalMode) "Reading from local file" else "Fetching from live API",
+                        text = if (isLocalMode) stringResource(R.string.data_source_local) else stringResource(R.string.data_source_api),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.secondary
                     )
@@ -57,7 +61,7 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
 
             // commenter name
             Column {
-                Text("Reviewer Name", style = MaterialTheme.typography.titleMedium)
+                Text(stringResource(R.string.setting_reviewer_name), style = MaterialTheme.typography.titleMedium)
                 OutlinedTextField(
                     value = userName,
                     onValueChange = { viewModel.setUserName(it) },
@@ -72,29 +76,29 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
 
             // Radio Buttons
             Column {
-                Text("Theme", style = MaterialTheme.typography.titleMedium)
+                Text(stringResource(R.string.setting_theme), style = MaterialTheme.typography.titleMedium)
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     RadioButton(
                         selected = !isDarkMode,
                         onClick = { viewModel.setDarkMode(false) }
                     )
-                    Text("Light Mode", modifier = Modifier.padding(end = 16.dp))
+                    Text(stringResource(R.string.theme_light), modifier = Modifier.padding(end = 16.dp))
 
                     RadioButton(
                         selected = isDarkMode,
                         onClick = { viewModel.setDarkMode(true) }
                     )
-                    Text("Dark Mode")
+                    Text(stringResource(R.string.theme_dark))
                 }
             }
 
             Divider()
 
             var languageDropdownExpanded by remember { mutableStateOf(false) }
-            val languageOptions = listOf("English", "日本語")
+            val languageOptions = listOf(stringResource(R.string.lang_english), stringResource(R.string.lang_chinese))
 
             Column {
-                Text("Language", style = MaterialTheme.typography.titleMedium)
+                Text(stringResource(R.string.setting_language), style = MaterialTheme.typography.titleMedium)
                 ExposedDropdownMenuBox(
                     expanded = languageDropdownExpanded,
                     onExpandedChange = { languageDropdownExpanded = !languageDropdownExpanded },
@@ -115,8 +119,12 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
                             DropdownMenuItem(
                                 text = { Text(selectionOption) },
                                 onClick = {
-                                    viewModel.setLanguage(selectionOption)
+                                    viewModel.setLanguage(selectionOption) // 存入 SharedPreferences
                                     languageDropdownExpanded = false
+
+                                    val localeCode = if (selectionOption == "中文") "zh-CN" else "en"
+                                    val appLocale: LocaleListCompat = LocaleListCompat.forLanguageTags(localeCode)
+                                    AppCompatDelegate.setApplicationLocales(appLocale)
                                 }
                             )
                         }
@@ -129,14 +137,14 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
                     onClick = { navController.navigate("info") },
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    Text("About App Info")
+                    Text(stringResource(R.string.btn_about_app))
                 }
 
                 TextButton(
                     onClick = { navController.navigate("legal") },
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    Text("Legal & Attributions")
+                    Text(stringResource(R.string.btn_legal_attributions))
                 }
             }
         }

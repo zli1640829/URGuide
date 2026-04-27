@@ -28,7 +28,9 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.stringResource
 import coil.compose.AsyncImage // Coil
+import com.zli164.urguide.R
 import com.zli164.urguide.model.Place
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -44,6 +46,12 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
 
     val urCoordinates = LatLng(43.1284, -77.6289)
     val cameraPositionState = rememberCameraPositionState { position = CameraPosition.fromLatLngZoom(urCoordinates, 15f) }
+
+    val categoryAll = stringResource(R.string.category_all)
+    val categoryDining = stringResource(R.string.category_dining_hall)
+    val categoryClass = stringResource(R.string.category_class_room)
+    val categoryRes = stringResource(R.string.category_residence_hall)
+    val categories = listOf(categoryAll, categoryDining, categoryClass, categoryRes)
 
     Box(modifier = Modifier.fillMaxSize()) {
         // map
@@ -69,16 +77,16 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
             ElevatedFilterChip(
                 selected = true,
                 onClick = { expanded = true },
-                label = { Text("Filter: $selectedCategory") },
-                trailingIcon = { Icon(Icons.Default.ArrowDropDown, "Drop Down") }
+                label = { Text(stringResource(R.string.filter_label, selectedCategory)) },
+                trailingIcon = { Icon(Icons.Default.ArrowDropDown, stringResource(R.string.desc_drop_down)) }
             )
             DropdownMenu(
                 expanded = expanded,
                 onDismissRequest = { expanded = false }
             ) {
-                listOf("All", "Dining Hall", "Class Room", "Residence Hall").forEach { category ->
+                categories.forEach { category ->
                     DropdownMenuItem(
-                        text = { Text(category) },
+                        text = { Text(translateCategory(category))},
                         onClick = {
                             viewModel.setCategory(category)
                             expanded = false
@@ -98,7 +106,7 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
                         // use Coil to load internet or local images
                         AsyncImage(
                             model = place.photoUrl ?: "https://via.placeholder.com/400x200.png?text=No+Image",
-                            contentDescription = "Place Photo",
+                            contentDescription = stringResource(R.string.desc_place_photo),
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .height(150.dp)
@@ -106,8 +114,11 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
                             contentScale = ContentScale.Crop
                         )
                         Spacer(modifier = Modifier.height(8.dp))
-                        Text(text = "Rating: ${place.rating ?: "N/A"} ⭐", style = MaterialTheme.typography.bodyLarge)
-                        Text(text = "Category: ${place.category}", style = MaterialTheme.typography.bodyMedium)
+                        Text(text = stringResource(R.string.rating_format, place.rating ?: "N/A"), style = MaterialTheme.typography.bodyLarge)
+                        Text(
+                            text = stringResource(R.string.category_format, place.category ?: stringResource(R.string.unknown_category)),
+                            style = MaterialTheme.typography.bodyMedium
+                        )
                         Spacer(modifier = Modifier.height(4.dp))
                     }
                 },
@@ -116,15 +127,16 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
                         selectedPlaceForDialog = null // close window
                         navController.navigate("detail/${place.name}") // jump to detail page
                     }) {
-                        Text("View Details")
+                        Text(stringResource(R.string.btn_view_details))
                     }
                 },
                 dismissButton = {
                     TextButton(onClick = { selectedPlaceForDialog = null }) {
-                        Text("Cancel")
+                        Text(stringResource(R.string.btn_cancel))
                     }
                 }
             )
         }
     }
 }
+

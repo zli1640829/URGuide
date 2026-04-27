@@ -9,6 +9,7 @@ interface PlacesApiService {
     @GET("maps/api/place/textsearch/json")
     suspend fun searchPlaces(
         @Query("query") query: String,
-        @Query("key") apiKey: String
+        @Query("key") apiKey: String,
+        @Query("language") languageCode: String
     ): PlaceResponse
 }

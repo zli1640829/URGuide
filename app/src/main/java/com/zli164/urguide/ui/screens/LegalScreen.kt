@@ -24,7 +24,7 @@ fun LegalScreen(navController: NavController) {
                     IconButton(onClick = { navController.popBackStack() }) {
                         Icon(
                             imageVector = Icons.Default.ArrowBack,
-                            contentDescription = "Back"
+                            contentDescription = stringResource(R.string.desc_back)
                         )
                     }
                 }
@@ -63,12 +63,12 @@ fun LegalScreen(navController: NavController) {
                 )
             }
 
-            item { AttributionItem("Google Places API", "Used for fetching location data, categories, and photos.") }
-            item { AttributionItem("Maps SDK for Android", "Provided by Google for rendering interactive campus maps.") }
-            item { AttributionItem("Coil", "Image loading library for Android, backed by Kotlin Coroutines.") }
-            item { AttributionItem("FuzzyWuzzy", "Fuzzy string matching algorithm used for the smart search feature.") }
-            item { AttributionItem("Retrofit & Gson", "Type-safe HTTP client and JSON serialization by Square and Google.") }
-            item { AttributionItem("Gemini AI", "Assisted in architecture design, logic debugging, and Compose UI generation.") }
+            item { AttributionItem(stringResource(R.string.attr_google_places_title), stringResource(R.string.attr_google_places_desc)) }
+            item { AttributionItem(stringResource(R.string.attr_maps_sdk_title), stringResource(R.string.attr_maps_sdk_desc)) }
+            item { AttributionItem(stringResource(R.string.attr_coil_title), stringResource(R.string.attr_coil_desc)) }
+            item { AttributionItem(stringResource(R.string.attr_fuzzywuzzy_title), stringResource(R.string.attr_fuzzywuzzy_desc)) }
+            item { AttributionItem(stringResource(R.string.attr_retrofit_title), stringResource(R.string.attr_retrofit_desc)) }
+            item { AttributionItem(stringResource(R.string.attr_gemini_title), stringResource(R.string.attr_gemini_desc)) }
         }
     }
 }

@@ -33,7 +33,12 @@ import com.zli164.urguide.model.Place
 fun ListScreen(navController: NavController, viewModel: MainViewModel) {
     val places by viewModel.places.collectAsState()
     val selectedCategory by viewModel.selectedCategory.collectAsState()
-    val categories = listOf("All", "Dining Hall", "Class Room", "Residence Hall")
+
+    val categoryAll = stringResource(R.string.category_all)
+    val categoryDining = stringResource(R.string.category_dining_hall)
+    val categoryClass = stringResource(R.string.category_class_room)
+    val categoryRes = stringResource(R.string.category_residence_hall)
+    val categories = listOf(categoryAll, categoryDining, categoryClass, categoryRes)
 
     val searchQuery by viewModel.searchQuery.collectAsState()
 
@@ -46,12 +51,12 @@ fun ListScreen(navController: NavController, viewModel: MainViewModel) {
             OutlinedTextField(
                 value = searchQuery,
                 onValueChange = { viewModel.updateSearchQuery(it) },
-                placeholder = { Text("Search places (e.g. Libary)...") },
+                placeholder = { Text(stringResource(R.string.search_placeholder)) },
                 leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
                 trailingIcon = {
                     if (searchQuery.isNotEmpty()) {
                         IconButton(onClick = { viewModel.updateSearchQuery("") }) {
-                            Icon(Icons.Default.Clear, contentDescription = "Clear")
+                            Icon(Icons.Default.Clear, contentDescription = stringResource(R.string.desc_clear))
                         }
                     }
                 },
@@ -66,7 +71,7 @@ fun ListScreen(navController: NavController, viewModel: MainViewModel) {
                 )
             )
 
-           // Scrollable Row with Filter Chips
+            // Scrollable Row with Filter Chips
             ScrollableTabRow(
                 selectedTabIndex = categories.indexOf(selectedCategory),
                 edgePadding = 16.dp,
@@ -77,7 +82,7 @@ fun ListScreen(navController: NavController, viewModel: MainViewModel) {
                     FilterChip(
                         selected = selectedCategory == category,
                         onClick = { viewModel.setCategory(category) },
-                        label = { Text(category) },
+                        label = { Text(translateCategory(category)) },
                         modifier = Modifier.padding(horizontal = 4.dp)
                     )
                 }
@@ -132,13 +137,13 @@ fun PlaceListItem(place: Place, onClick: () -> Unit) {
                     maxLines = 1
                 )
                 Text(
-                    text = place.category ?: "Unknown",
+                    text = place.category ?: stringResource(R.string.unknown_category),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.secondary
                 )
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        text = "⭐ ${place.rating ?: "N/A"}",
+                        text = stringResource(R.string.rating_star_format, place.rating ?: "N/A"),
                         style = MaterialTheme.typography.bodyMedium
                     )
                 }
@@ -146,3 +151,4 @@ fun PlaceListItem(place: Place, onClick: () -> Unit) {
         }
     }
 }
+
