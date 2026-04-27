@@ -17,12 +17,27 @@ import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 import me.xdrop.fuzzywuzzy.FuzzySearch
+import android.content.Context
+import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+
 
 
 class MainViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val _isLocalMode = MutableStateFlow(true)
+    private val prefs = application.getSharedPreferences("ur_guide_prefs", Context.MODE_PRIVATE)
+    private val _isLocalMode = MutableStateFlow(prefs.getBoolean("is_local_mode", true))
     val isLocalMode = _isLocalMode.asStateFlow()
+
+    private val _isDarkMode = MutableStateFlow(prefs.getBoolean("is_dark_mode", false))
+    val isDarkMode = _isDarkMode.asStateFlow()
+
+    private val _language = MutableStateFlow(prefs.getString("language", "English") ?: "English")
+    val language = _language.asStateFlow()
 
     private val _allPlaces = MutableStateFlow<List<Place>>(emptyList())
 
@@ -41,6 +56,27 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     fun updateSearchQuery(query: String) {
         _searchQuery.value = query
         applyFilter()
+    }
+
+    fun toggleDataSource(isLocal: Boolean) {
+        _isLocalMode.value = isLocal
+        prefs.edit().putBoolean("is_local_mode", isLocal).apply() // save to local
+        refreshData()
+    }
+
+    fun setUserName(name: String) {
+        _userName.value = name
+        prefs.edit().putString("user_name", name).apply()
+    }
+
+    fun setDarkMode(isDark: Boolean) {
+        _isDarkMode.value = isDark
+        prefs.edit().putBoolean("is_dark_mode", isDark).apply()
+    }
+
+    fun setLanguage(lang: String) {
+        _language.value = lang
+        prefs.edit().putString("language", lang).apply()
     }
     private fun applyFilter() {
         // first according to category
@@ -79,11 +115,6 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
     init {
-        refreshData()
-    }
-
-    fun toggleDataSource(isLocal: Boolean) {
-        _isLocalMode.value = isLocal
         refreshData()
     }
 

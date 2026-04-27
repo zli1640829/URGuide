@@ -16,6 +16,7 @@ import androidx.navigation.navArgument
 import com.zli164.urguide.ui.screens.DetailScreen
 import com.zli164.urguide.ui.screens.HomeScreen
 import com.zli164.urguide.ui.screens.ListScreen
+import com.zli164.urguide.ui.screens.SettingsScreen
 
 enum class Screen(val route: String) {
     Home("home"),
@@ -52,7 +53,7 @@ fun URTourApp(viewModel: MainViewModel) {
                 DetailScreen(navController, viewModel = viewModel, placeName = name)
             }
 
-//            composable(Screen.Settings.route) { SettingsScreen(navController) }
+            composable(Screen.Settings.route) { SettingsScreen(navController,viewModel = viewModel ) }
 //
 //            composable(Screen.Info.route) { InfoScreen() }
 //
