@@ -123,6 +123,22 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
                     }
                 }
             }
+            Divider()
+            Column(modifier = Modifier.fillMaxWidth()) {
+                TextButton(
+                    onClick = { navController.navigate("info") },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text("About App Info")
+                }
+
+                TextButton(
+                    onClick = { navController.navigate("legal") },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text("Legal & Attributions")
+                }
+            }
         }
     }
 }

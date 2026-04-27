@@ -18,6 +18,7 @@ import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 import me.xdrop.fuzzywuzzy.FuzzySearch
 import android.content.Context
+import com.google.gson.reflect.TypeToken
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
@@ -31,6 +32,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     private val prefs = application.getSharedPreferences("ur_guide_prefs", Context.MODE_PRIVATE)
     private val _isLocalMode = MutableStateFlow(prefs.getBoolean("is_local_mode", true))
+    private val _reviewsMap = MutableStateFlow<Map<String, List<Review>>>(loadReviewsFromPrefs())
     val isLocalMode = _isLocalMode.asStateFlow()
 
     private val _isDarkMode = MutableStateFlow(prefs.getBoolean("is_dark_mode", false))
@@ -47,7 +49,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private val _places = MutableStateFlow<List<Place>>(emptyList())
     val places = _places.asStateFlow()
 
-    private val _userName = MutableStateFlow("default")
+    private val _userName = MutableStateFlow(prefs.getString("user_name", "default") ?: "default")
     val userName = _userName.asStateFlow()
 
     private val _searchQuery = MutableStateFlow("")
@@ -66,7 +68,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     fun setUserName(name: String) {
         _userName.value = name
-        prefs.edit().putString("user_name", name).apply()
+        prefs.edit().putString("user_name", name).commit()
     }
 
     fun setDarkMode(isDark: Boolean) {
@@ -86,33 +88,47 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             _allPlaces.value.filter { it.category == _selectedCategory.value }
         }
 
-        // then according to searching keywords
-        if (_searchQuery.value.isBlank()) {
-            _places.value = filteredByCategory
+        val finalPlaces = if (_searchQuery.value.isBlank()) {
+            filteredByCategory
         } else {
-            _places.value = filteredByCategory.filter { place ->
-                // match success with score > 60
-                val ratio = FuzzySearch.partialRatio(_searchQuery.value.lowercase(), place.name.lowercase())
+            filteredByCategory.filter { place ->
+                val ratio = me.xdrop.fuzzywuzzy.FuzzySearch.partialRatio(_searchQuery.value.lowercase(), place.name.lowercase())
                 ratio > 60
             }
         }
+
+        // stick every place with comment in the database
+        _places.value = finalPlaces.map { place ->
+            val savedReviews = _reviewsMap.value[place.name] ?: emptyList()
+            place.copy(reviews = savedReviews)
+        }
     }
 
+    private fun loadReviewsFromPrefs(): Map<String, List<Review>> {
+        val json = prefs.getString("reviews_database", "{}")
+        val type = object : TypeToken<Map<String, List<Review>>>() {}.type
+        return Gson().fromJson(json, type) ?: emptyMap()
+    }
+
+    private fun saveReviewsToPrefs(map: Map<String, List<Review>>) {
+        val json = Gson().toJson(map)
+        prefs.edit().putString("reviews_database", json).apply()
+    }
     fun submitReview(placeName: String, rating: Int, comment: String) {
-        val currentPlaces = _allPlaces.value.toMutableList()
-        val index = currentPlaces.indexOfFirst { it.name == placeName }
+        val currentMap = _reviewsMap.value.toMutableMap()
+        val existingReviews = currentMap[placeName] ?: emptyList()
 
-        if (index != -1) {
-            val place = currentPlaces[index]
-            val newReview = Review(author = _userName.value, rating = rating, text = comment)
+        val newReview = Review(
+            author = _userName.value,
+            rating = rating,
+            text = comment
+        )
 
-            val safeReviews = place.reviews ?: emptyList()
-            val updatedPlace = place.copy(reviews = safeReviews + newReview)
-            currentPlaces[index] = updatedPlace
+        currentMap[placeName] = existingReviews + newReview
+        _reviewsMap.value = currentMap
+        saveReviewsToPrefs(currentMap)
 
-            _allPlaces.value = currentPlaces
-            applyFilter() // refresh UI
-        }
+        applyFilter()
     }
     init {
         refreshData()

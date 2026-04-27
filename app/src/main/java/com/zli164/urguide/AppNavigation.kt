@@ -15,6 +15,8 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.zli164.urguide.ui.screens.DetailScreen
 import com.zli164.urguide.ui.screens.HomeScreen
+import com.zli164.urguide.ui.screens.InfoScreen
+import com.zli164.urguide.ui.screens.LegalScreen
 import com.zli164.urguide.ui.screens.ListScreen
 import com.zli164.urguide.ui.screens.SettingsScreen
 
@@ -54,17 +56,10 @@ fun URTourApp(viewModel: MainViewModel) {
             }
 
             composable(Screen.Settings.route) { SettingsScreen(navController,viewModel = viewModel ) }
-//
-//            composable(Screen.Info.route) { InfoScreen() }
-//
-//            composable(Screen.Legal.route) { LegalScreen() }
+            composable(Screen.Legal.route) { LegalScreen(navController) }
+            composable(Screen.Info.route) { InfoScreen(navController) }
         }
     }
-}
-
-@Composable
-fun ListScreen(x0: NavHostController) {
-    TODO("Not yet implemented")
 }
 
 @Composable

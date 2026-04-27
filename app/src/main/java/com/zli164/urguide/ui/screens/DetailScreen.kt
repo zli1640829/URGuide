@@ -52,9 +52,8 @@ fun DetailScreen(
     val context = LocalContext.current
     val places by viewModel.places.collectAsState()
     val place = places.find { it.name == placeName }
-    var reviewText by remember { mutableStateOf("") }
-    var reviewRating by remember { mutableStateOf(5) }
     var showSuccessAnimation by remember { mutableStateOf(false) }
+    val currentUserName by viewModel.userName.collectAsState()
 
     val customDescription = remember(place?.name) {
         place?.name?.let { name ->
@@ -192,6 +191,12 @@ fun DetailScreen(
                             onValueChange = { reviewText = it },
                             label = { Text("Write a review...") },
                             modifier = Modifier.fillMaxWidth().padding(top = 16.dp)
+                        )
+                        Text(
+                            text = "Posting as: $currentUserName",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.padding(top = 4.dp)
                         )
 
                         Row(

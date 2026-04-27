@@ -16,8 +16,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             val isDarkMode by mainViewModel.isDarkMode.collectAsState()
 
-            URGuideTheme {
-                URTourApp(mainViewModel)
+            URGuideTheme(darkTheme = isDarkMode) {
+                URTourApp(viewModel = mainViewModel)
             }
         }
     }

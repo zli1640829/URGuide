@@ -46,7 +46,7 @@ fun InteractiveStarRating(
         for (i in 1..maxStars) {
             // enlarge the star
             val scale by animateFloatAsState(
-                targetValue = if (i <= rating) 2.0f else 1.0f,
+                targetValue = if (i <= rating) 1.5f else 1.0f,
                 label = "starScale"
             )
 

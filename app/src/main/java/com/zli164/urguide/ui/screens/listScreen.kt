@@ -36,7 +36,6 @@ fun ListScreen(navController: NavController, viewModel: MainViewModel) {
     val categories = listOf("All", "Dining Hall", "Class Room", "Residence Hall")
 
     val searchQuery by viewModel.searchQuery.collectAsState()
-    var isSearchActive by remember { mutableStateOf(false) }
 
     Scaffold(
         topBar = {

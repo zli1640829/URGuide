@@ -29,4 +29,13 @@
     <string name="Danforth_Dining_Hall">Actually edible</string>
     <string name="no_results">No result found</string>
     <string name="title_list">Ur places list </string>
+    <string name="title_info">App Info</string>
+    <string name="app_version">Version: 1.0.0</string>
+    <string name="app_build">Build: 20260429</string>
+    <string name="app_name_display">UR Guide</string>
+    <string name="copyright">© 2026 Zhiheng Li. All rights reserved.</string>
+    <string name="title_legal">Legal &amp; Attributions</string>
+    <string name="header_tos">Terms of Service</string>
+    <string name="content_tos">This application is developed as an academic project for CSC 214. It is provided "as is" without warranty of any kind. Data accuracy is dependent on third-party APIs.</string>
+    <string name="header_attributions">Attributions &amp; Open Source</string>
 </resources>
