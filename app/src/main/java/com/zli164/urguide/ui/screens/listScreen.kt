@@ -33,12 +33,7 @@ import com.zli164.urguide.model.Place
 fun ListScreen(navController: NavController, viewModel: MainViewModel) {
     val places by viewModel.places.collectAsState()
     val selectedCategory by viewModel.selectedCategory.collectAsState()
-
-    val categoryAll = stringResource(R.string.category_all)
-    val categoryDining = stringResource(R.string.category_dining_hall)
-    val categoryClass = stringResource(R.string.category_class_room)
-    val categoryRes = stringResource(R.string.category_residence_hall)
-    val categories = listOf(categoryAll, categoryDining, categoryClass, categoryRes)
+    val categories = listOf("All", "Dining Hall", "Class Room", "Residence Hall")
 
     val searchQuery by viewModel.searchQuery.collectAsState()
 

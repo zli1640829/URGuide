@@ -47,11 +47,7 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
     val urCoordinates = LatLng(43.1284, -77.6289)
     val cameraPositionState = rememberCameraPositionState { position = CameraPosition.fromLatLngZoom(urCoordinates, 15f) }
 
-    val categoryAll = stringResource(R.string.category_all)
-    val categoryDining = stringResource(R.string.category_dining_hall)
-    val categoryClass = stringResource(R.string.category_class_room)
-    val categoryRes = stringResource(R.string.category_residence_hall)
-    val categories = listOf(categoryAll, categoryDining, categoryClass, categoryRes)
+    val categories = listOf("All", "Dining Hall", "Class Room", "Residence Hall")
 
     Box(modifier = Modifier.fillMaxSize()) {
         // map
@@ -77,7 +73,7 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
             ElevatedFilterChip(
                 selected = true,
                 onClick = { expanded = true },
-                label = { Text(stringResource(R.string.filter_label, selectedCategory)) },
+                label = { Text(translateCategory(stringResource(R.string.filter_label, selectedCategory)) )},
                 trailingIcon = { Icon(Icons.Default.ArrowDropDown, stringResource(R.string.desc_drop_down)) }
             )
             DropdownMenu(
