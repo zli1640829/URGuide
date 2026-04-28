@@ -17,7 +17,8 @@ class ApiNetworkTest {
         val apiKey = com.zli164.urguide.BuildConfig.MAPS_API_KEY
         val response = RetrofitClient.apiService.searchPlaces(
             query = "University of Rochester landmark",
-            apiKey = apiKey
+            apiKey = apiKey,
+            languageCode = "en"
         )
 
         assertTrue("API should not return empty", response.results.isNotEmpty())
