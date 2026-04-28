@@ -7,21 +7,53 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.core.os.LocaleListCompat
 import androidx.navigation.NavController
 import com.zli164.urguide.MainViewModel
 import com.zli164.urguide.R
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
-    // listen to all settings
     val isLocalMode by viewModel.isLocalMode.collectAsState()
     val userName by viewModel.userName.collectAsState()
     val isDarkMode by viewModel.isDarkMode.collectAsState()
     val language by viewModel.language.collectAsState()
 
+    SettingsScreenContent(
+        isLocalMode = isLocalMode,
+        userName = userName,
+        isDarkMode = isDarkMode,
+        language = language,
+        onToggleDataSource = { isLocal -> viewModel.toggleDataSource(isLocal) },
+        onUserNameChange = { name -> viewModel.setUserName(name) },
+        onDarkModeChange = { isDark -> viewModel.setDarkMode(isDark) },
+        onLanguageSelect = { selectionOption ->
+            viewModel.setLanguage(selectionOption)
+            val localeCode = if (selectionOption == "中文" || selectionOption == "Chinese") "zh-CN" else "en"
+            val appLocale: LocaleListCompat = LocaleListCompat.forLanguageTags(localeCode)
+            AppCompatDelegate.setApplicationLocales(appLocale)
+        },
+        onNavigateInfo = { navController.navigate("info") },
+        onNavigateLegal = { navController.navigate("legal") }
+    )
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun SettingsScreenContent(
+    isLocalMode: Boolean,
+    userName: String,
+    isDarkMode: Boolean,
+    language: String,
+    onToggleDataSource: (Boolean) -> Unit,
+    onUserNameChange: (String) -> Unit,
+    onDarkModeChange: (Boolean) -> Unit,
+    onLanguageSelect: (String) -> Unit,
+    onNavigateInfo: () -> Unit,
+    onNavigateLegal: () -> Unit
+) {
     Scaffold(
         topBar = {
             TopAppBar(title = { Text(stringResource(R.string.title_settings)) })
@@ -35,7 +67,6 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
             verticalArrangement = Arrangement.spacedBy(24.dp)
         ) {
 
-            // switch data source
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -52,19 +83,18 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
                 Switch(
                     checked = !isLocalMode,
                     onCheckedChange = { isApiMode ->
-                        viewModel.toggleDataSource(!isApiMode)
+                        onToggleDataSource(!isApiMode) // 使用回调
                     }
                 )
             }
 
             Divider()
 
-            // commenter name
             Column {
                 Text(stringResource(R.string.setting_reviewer_name), style = MaterialTheme.typography.titleMedium)
                 OutlinedTextField(
                     value = userName,
-                    onValueChange = { viewModel.setUserName(it) },
+                    onValueChange = onUserNameChange, // 使用回调
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(top = 8.dp),
@@ -74,19 +104,18 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
 
             Divider()
 
-            // Radio Buttons
             Column {
                 Text(stringResource(R.string.setting_theme), style = MaterialTheme.typography.titleMedium)
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     RadioButton(
                         selected = !isDarkMode,
-                        onClick = { viewModel.setDarkMode(false) }
+                        onClick = { onDarkModeChange(false) } // 使用回调
                     )
                     Text(stringResource(R.string.theme_light), modifier = Modifier.padding(end = 16.dp))
 
                     RadioButton(
                         selected = isDarkMode,
-                        onClick = { viewModel.setDarkMode(true) }
+                        onClick = { onDarkModeChange(true) } // 使用回调
                     )
                     Text(stringResource(R.string.theme_dark))
                 }
@@ -119,12 +148,8 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
                             DropdownMenuItem(
                                 text = { Text(selectionOption) },
                                 onClick = {
-                                    viewModel.setLanguage(selectionOption) // 存入 SharedPreferences
+                                    onLanguageSelect(selectionOption) // 触发提升的回调
                                     languageDropdownExpanded = false
-
-                                    val localeCode = if (selectionOption == "中文") "zh-CN" else "en"
-                                    val appLocale: LocaleListCompat = LocaleListCompat.forLanguageTags(localeCode)
-                                    AppCompatDelegate.setApplicationLocales(appLocale)
                                 }
                             )
                         }
@@ -132,21 +157,41 @@ fun SettingsScreen(navController: NavController, viewModel: MainViewModel) {
                 }
             }
             Divider()
+
             Column(modifier = Modifier.fillMaxWidth()) {
                 TextButton(
-                    onClick = { navController.navigate("info") },
+                    onClick = onNavigateInfo, // 使用回调
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(stringResource(R.string.btn_about_app))
                 }
 
                 TextButton(
-                    onClick = { navController.navigate("legal") },
+                    onClick = onNavigateLegal, // 使用回调
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(stringResource(R.string.btn_legal_attributions))
                 }
             }
         }
+    }
+}
+
+@Preview(showBackground = true, showSystemUi = true)
+@Composable
+fun SettingsScreenPreview() {
+    MaterialTheme {
+        SettingsScreenContent(
+            isLocalMode = true,
+            userName = "Zhiheng",
+            isDarkMode = false,
+            language = "English",
+            onToggleDataSource = {},
+            onUserNameChange = {},
+            onDarkModeChange = {},
+            onLanguageSelect = {},
+            onNavigateInfo = {},
+            onNavigateLegal = {}
+        )
     }
 }

@@ -12,63 +12,57 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import coil.compose.AsyncImage
 import com.zli164.urguide.MainViewModel
 import com.zli164.urguide.R
+import com.zli164.urguide.model.Geometry
+import com.zli164.urguide.model.Location
 import com.zli164.urguide.model.Place
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ListScreen(navController: NavController, viewModel: MainViewModel) {
     val places by viewModel.places.collectAsState()
     val selectedCategory by viewModel.selectedCategory.collectAsState()
-    val categories = listOf("All", "Dining Hall", "Class Room", "Residence Hall")
-
     val searchQuery by viewModel.searchQuery.collectAsState()
 
+    ListScreenContent(
+        places = places,
+        selectedCategory = selectedCategory,
+        searchQuery = searchQuery,
+        onSearchQueryChange = { viewModel.updateSearchQuery(it) },
+        onCategorySelect = { viewModel.setCategory(it) },
+        onPlaceClick = { place -> navController.navigate("detail/${place.name}") }
+    )
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ListScreenContent(
+    places: List<Place>,
+    selectedCategory: String,
+    searchQuery: String,
+    onSearchQueryChange: (String) -> Unit,
+    onCategorySelect: (String) -> Unit,
+    onPlaceClick: (Place) -> Unit
+) {
+    val categories = listOf("All", "Dining Hall", "Class Room", "Residence Hall")
+
     Scaffold(
-        topBar = {
-            TopAppBar(title = { Text(stringResource(R.string.title_list)) })
-        }
+        topBar = { TopAppBar(title = { Text(stringResource(R.string.title_list)) }) }
     ) { padding ->
         Column(modifier = Modifier.padding(padding).fillMaxSize()) {
-            OutlinedTextField(
-                value = searchQuery,
-                onValueChange = { viewModel.updateSearchQuery(it) },
-                placeholder = { Text(stringResource(R.string.search_placeholder)) },
-                leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
-                trailingIcon = {
-                    if (searchQuery.isNotEmpty()) {
-                        IconButton(onClick = { viewModel.updateSearchQuery("") }) {
-                            Icon(Icons.Default.Clear, contentDescription = stringResource(R.string.desc_clear))
-                        }
-                    }
-                },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 8.dp),
-                singleLine = true,
-                shape = RoundedCornerShape(24.dp),
-                colors = OutlinedTextFieldDefaults.colors(
-                    focusedBorderColor = MaterialTheme.colorScheme.primary,
-                    unfocusedBorderColor = MaterialTheme.colorScheme.outlineVariant
-                )
-            )
 
-            // Scrollable Row with Filter Chips
             ScrollableTabRow(
-                selectedTabIndex = categories.indexOf(selectedCategory),
+                selectedTabIndex = categories.indexOf(selectedCategory).takeIf { it >= 0 } ?: 0,
                 edgePadding = 16.dp,
                 divider = {},
                 containerColor = androidx.compose.ui.graphics.Color.Transparent
@@ -76,7 +70,7 @@ fun ListScreen(navController: NavController, viewModel: MainViewModel) {
                 categories.forEach { category ->
                     FilterChip(
                         selected = selectedCategory == category,
-                        onClick = { viewModel.setCategory(category) },
+                        onClick = { onCategorySelect(category) }, // state hoisting
                         label = { Text(translateCategory(category)) },
                         modifier = Modifier.padding(horizontal = 4.dp)
                     )
@@ -93,15 +87,14 @@ fun ListScreen(navController: NavController, viewModel: MainViewModel) {
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     items(places) { place ->
-                        PlaceListItem(place = place) {
-                            navController.navigate("detail/${place.name}")
-                        }
+                        PlaceListItem(place = place, onClick = { onPlaceClick(place) })
                     }
                 }
             }
         }
     }
 }
+
 
 @Composable
 fun PlaceListItem(place: Place, onClick: () -> Unit) {
@@ -132,7 +125,7 @@ fun PlaceListItem(place: Place, onClick: () -> Unit) {
                     maxLines = 1
                 )
                 Text(
-                    text = place.category ?: stringResource(R.string.unknown_category),
+                    text = translateCategory(place.category ?: stringResource(R.string.unknown_category)),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.secondary
                 )
@@ -147,3 +140,21 @@ fun PlaceListItem(place: Place, onClick: () -> Unit) {
     }
 }
 
+@Preview(showBackground = true)
+@Composable
+fun ListScreenPreview() {
+    val dummyPlaces = listOf(
+        Place("Rush Rhees Library", 4.8, "Class Room", null, Geometry(Location(0.0, 0.0))),
+        Place("Douglass Dining", 3.2, "Dining Hall", null, Geometry(Location(0.0, 0.0)))
+    )
+    MaterialTheme {
+        ListScreenContent(
+            places = dummyPlaces,
+            selectedCategory = "All",
+            searchQuery = "",
+            onSearchQueryChange = {},
+            onCategorySelect = {},
+            onPlaceClick = {}
+        )
+    }
+}

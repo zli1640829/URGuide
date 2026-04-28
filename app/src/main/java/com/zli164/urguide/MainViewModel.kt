@@ -16,16 +16,10 @@ import java.io.InputStreamReader
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
-import me.xdrop.fuzzywuzzy.FuzzySearch
 import android.content.Context
-import androidx.compose.runtime.Composable
 import com.google.gson.reflect.TypeToken
-import androidx.lifecycle.viewModelScope
-import kotlinx.coroutines.async
-import kotlinx.coroutines.awaitAll
-import kotlinx.coroutines.coroutineScope
-import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.launch
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 
 
@@ -82,24 +76,13 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         prefs.edit().putString("language", lang).apply()
     }
     private fun applyFilter() {
-        // first according to category
         val filteredByCategory = if (_selectedCategory.value == "All") {
             _allPlaces.value
         } else {
             _allPlaces.value.filter { it.category == _selectedCategory.value }
         }
 
-        val finalPlaces = if (_searchQuery.value.isBlank()) {
-            filteredByCategory
-        } else {
-            filteredByCategory.filter { place ->
-                val ratio = me.xdrop.fuzzywuzzy.FuzzySearch.partialRatio(_searchQuery.value.lowercase(), place.name.lowercase())
-                ratio > 60
-            }
-        }
-
-        // stick every place with comment in the database
-        _places.value = finalPlaces.map { place ->
+        _places.value = filteredByCategory.map { place ->
             val savedReviews = _reviewsMap.value[place.name] ?: emptyList()
             place.copy(reviews = savedReviews)
         }
@@ -158,12 +141,12 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    private fun loadFromAssets(): List<Place> {
+    private suspend fun loadFromAssets(): List<Place> = withContext(Dispatchers.IO) {
         val inputStream = getApplication<Application>().assets.open("rochester_poi.json")
         val reader = InputStreamReader(inputStream)
         val response = Gson().fromJson(reader, PlaceResponse::class.java)
         reader.close()
-        return response.results
+        response.results
     }
 
     private suspend fun loadFromApi(): List<Place> {
@@ -210,16 +193,6 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    @Composable
-    fun translateCategory(category: String): String {
-        return when (category) {
-            "All" -> "全部 (All)"
-            "Dining Hall" -> "餐厅 (Dining Hall)"
-            "Class Room" -> "教学楼 (Class Room)"
-            "Residence Hall" -> "宿舍 (Residence Hall)"
-            else -> category
-        }
-    }
 
 
 }

@@ -29,28 +29,42 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.tooling.preview.Preview
 import coil.compose.AsyncImage // Coil
 import com.zli164.urguide.R
 import com.zli164.urguide.model.Place
+import com.zli164.urguide.model.Geometry
+import com.zli164.urguide.model.Location
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
     val places by viewModel.places.collectAsState()
     val selectedCategory by viewModel.selectedCategory.collectAsState()
 
-    // control status of expansion menu
+    HomeScreenContent(
+        places = places,
+        selectedCategory = selectedCategory,
+        onCategorySelect = { viewModel.setCategory(it) },
+        onPlaceClick = { place -> navController.navigate("detail/${place.name}") }
+    )
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun HomeScreenContent(
+    places: List<Place>,
+    selectedCategory: String,
+    onCategorySelect: (String) -> Unit,
+    onPlaceClick: (Place) -> Unit
+) {
     var expanded by remember { mutableStateOf(false) }
-    // control showcase of Dialog and location
     var selectedPlaceForDialog by remember { mutableStateOf<Place?>(null) }
+    val categories = listOf("All", "Dining Hall", "Class Room", "Residence Hall")
 
     val urCoordinates = LatLng(43.1284, -77.6289)
     val cameraPositionState = rememberCameraPositionState { position = CameraPosition.fromLatLngZoom(urCoordinates, 15f) }
 
-    val categories = listOf("All", "Dining Hall", "Class Room", "Residence Hall")
-
     Box(modifier = Modifier.fillMaxSize()) {
-        // map
         GoogleMap(
             modifier = Modifier.fillMaxSize(),
             cameraPositionState = cameraPositionState
@@ -59,22 +73,20 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
                 Marker(
                     state = MarkerState(position = LatLng(place.geometry.location.lat, place.geometry.location.lng)),
                     title = place.name,
-                    // intercept Marker tap，show our Dialog
                     onClick = {
                         selectedPlaceForDialog = place
-                        true // no need default map animation
+                        true
                     }
                 )
             }
         }
 
-        // 2. Dropdown menu
         Box(modifier = Modifier.padding(17.dp).align(Alignment.TopStart)) {
             ElevatedFilterChip(
                 selected = true,
                 onClick = { expanded = true },
-                label = { Text(translateCategory(stringResource(R.string.filter_label, selectedCategory)) )},
-                trailingIcon = { Icon(Icons.Default.ArrowDropDown, stringResource(R.string.desc_drop_down)) }
+                label = { Text(stringResource(R.string.filter_label, translateCategory(selectedCategory)) ) },
+                trailingIcon = { Icon(Icons.Default.ArrowDropDown, contentDescription = null) }
             )
             DropdownMenu(
                 expanded = expanded,
@@ -82,9 +94,9 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
             ) {
                 categories.forEach { category ->
                     DropdownMenuItem(
-                        text = { Text(translateCategory(category))},
+                        text = { Text(translateCategory(category)) },
                         onClick = {
-                            viewModel.setCategory(category)
+                            onCategorySelect(category)
                             expanded = false
                         }
                     )
@@ -92,47 +104,37 @@ fun HomeScreen(navController: NavController, viewModel: MainViewModel) {
             }
         }
 
-        // 3. detail Dialog
         selectedPlaceForDialog?.let { place ->
             AlertDialog(
                 onDismissRequest = { selectedPlaceForDialog = null },
                 title = { Text(place.name) },
-                text = {
-                    Column {
-                        // use Coil to load internet or local images
-                        AsyncImage(
-                            model = place.photoUrl ?: "https://via.placeholder.com/400x200.png?text=No+Image",
-                            contentDescription = stringResource(R.string.desc_place_photo),
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(150.dp)
-                                .clip(RoundedCornerShape(8.dp)),
-                            contentScale = ContentScale.Crop
-                        )
-                        Spacer(modifier = Modifier.height(8.dp))
-                        Text(text = stringResource(R.string.rating_format, place.rating ?: "N/A"), style = MaterialTheme.typography.bodyLarge)
-                        Text(
-                            text = stringResource(R.string.category_format, place.category ?: stringResource(R.string.unknown_category)),
-                            style = MaterialTheme.typography.bodyMedium
-                        )
-                        Spacer(modifier = Modifier.height(4.dp))
-                    }
-                },
+                text = {  },
                 confirmButton = {
                     Button(onClick = {
-                        selectedPlaceForDialog = null // close window
-                        navController.navigate("detail/${place.name}") // jump to detail page
-                    }) {
-                        Text(stringResource(R.string.btn_view_details))
-                    }
+                        selectedPlaceForDialog = null
+                        onPlaceClick(place)
+                    }) { Text("View Details") }
                 },
                 dismissButton = {
-                    TextButton(onClick = { selectedPlaceForDialog = null }) {
-                        Text(stringResource(R.string.btn_cancel))
-                    }
+                    TextButton(onClick = { selectedPlaceForDialog = null }) { Text("Cancel") }
                 }
             )
         }
     }
 }
 
+@Preview(showBackground = true)
+@Composable
+fun HomeScreenPreview() {
+    val dummyPlaces = listOf(Place("Rush Rhees", 4.8, "Class Room", null,
+        Geometry(Location(43.1284, -77.6289))
+    ))
+    MaterialTheme {
+        HomeScreenContent(
+            places = dummyPlaces,
+            selectedCategory = "All",
+            onCategorySelect = {},
+            onPlaceClick = {}
+        )
+    }
+}

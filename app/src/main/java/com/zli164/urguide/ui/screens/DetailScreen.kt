@@ -23,38 +23,46 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.dp
+import com.zli164.urguide.model.Place
+
 import androidx.navigation.NavController
 import coil.compose.AsyncImage
 import com.zli164.urguide.MainViewModel
 import com.zli164.urguide.R
-import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.foundation.gestures.detectDragGestures
-import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Text
-import androidx.compose.runtime.*
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.unit.dp
+import com.zli164.urguide.model.Geometry
+import com.zli164.urguide.model.Location
 import com.zli164.urguide.ui.animations.InteractiveStarRating
 import com.zli164.urguide.ui.animations.ThumbUpAnimationOverlay
+import androidx.compose.ui.tooling.preview.Preview
+
+@Composable
+fun DetailScreen(navController: NavController, viewModel: MainViewModel, placeName: String?) {
+    val places by viewModel.places.collectAsState()
+    val place = places.find { it.name == placeName }
+    val currentUserName by viewModel.userName.collectAsState()
+
+    DetailScreenContent(
+        place = place,
+        currentUserName = currentUserName,
+        onBackClick = { navController.popBackStack() },
+        onSubmitReview = { rating, comment ->
+            place?.let { viewModel.submitReview(it.name, rating, comment) }
+        }
+    )
+}
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun DetailScreen(
-    navController: NavController,
-    viewModel: MainViewModel,
-    placeName: String?
+fun DetailScreenContent(
+    place: Place?,
+    currentUserName: String,
+    onBackClick: () -> Unit,
+    onSubmitReview: (Int, String) -> Unit
 ) {
     val context = LocalContext.current
-    val places by viewModel.places.collectAsState()
-    val place = places.find { it.name == placeName }
     var showSuccessAnimation by remember { mutableStateOf(false) }
-    val currentUserName by viewModel.userName.collectAsState()
-
     val customDescription = remember(place?.name) {
         place?.name?.let { name ->
             val resName = name.replace(" ", "_")
@@ -71,11 +79,8 @@ fun DetailScreen(
                 TopAppBar(
                     title = { Text(place?.name ?: stringResource(R.string.title_detail_fallback)) },
                     navigationIcon = {
-                        IconButton(onClick = { navController.popBackStack() }) {
-                            Icon(
-                                Icons.Default.ArrowBack,
-                                contentDescription = stringResource(R.string.back_button)
-                            )
+                        IconButton(onClick = onBackClick) {
+                            Icon(Icons.Default.ArrowBack, contentDescription = "Back")
                         }
                     }
                 )
@@ -105,6 +110,8 @@ fun DetailScreen(
                         contentScale = ContentScale.Crop
                     )
 
+                    val category: String = place.category ?: "None"
+
                     Column(modifier = Modifier.padding(16.dp)) {
 
                         Surface(
@@ -113,7 +120,7 @@ fun DetailScreen(
                             modifier = Modifier.padding(vertical = 8.dp)
                         ) {
                             Text(
-                                text = "${stringResource(R.string.label_category)} ${place.category}",
+                                text = "${stringResource(R.string.label_category)} ${translateCategory(category)}",
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
                                 style = MaterialTheme.typography.labelLarge
                             )
@@ -211,7 +218,7 @@ fun DetailScreen(
 
                             Button(onClick = {
                                 if (reviewText.isNotBlank()) {
-                                    viewModel.submitReview(place.name, reviewRating, reviewText)
+                                    onSubmitReview(reviewRating, reviewText)
                                     reviewText = ""
                                     showSuccessAnimation = true
                                 }
@@ -219,7 +226,6 @@ fun DetailScreen(
                                 Text(stringResource(R.string.btn_submit))
                             }
                         }
-
                     }
                 }
             }
@@ -227,6 +233,26 @@ fun DetailScreen(
         ThumbUpAnimationOverlay(
             show = showSuccessAnimation,
             onAnimationComplete = { showSuccessAnimation = false }
+        )
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun DetailScreenPreview() {
+    val dummyPlace = Place(
+        name = "Rush Rhees Library",
+        rating = 4.8,
+        category = "Class Room",
+        photoUrl = null,
+        geometry = Geometry(Location(43.128, -77.62)),
+    )
+    MaterialTheme {
+        DetailScreenContent(
+            place = dummyPlace,
+            currentUserName = "Zhiheng",
+            onBackClick = {},
+            onSubmitReview = { _, _ -> }
         )
     }
 }
